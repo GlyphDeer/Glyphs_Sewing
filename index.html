@@ -3,1128 +3,526 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Singer 384 — Sewing Machine Reference</title>
+  <title>Singer 384 — Sewing Machine Wiki</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<!-- ═══ HEADER ═══════════════════════════════════════════════════ -->
 <header class="site-header">
   <div class="logo">
     <span class="logo-badge">Singer</span>
     <div>
       <div class="logo-text">Model 384</div>
-      <div class="logo-sub">Machine Reference Guide</div>
+      <div class="logo-sub">Sewing Machine Wiki</div>
     </div>
   </div>
   <div class="header-spacer"></div>
-  <div class="search-bar">
-    <span class="search-icon">🔍</span>
-    <input type="text" id="searchInput" placeholder="Search stitches…" autocomplete="off" />
+  <div class="search-wrap">
+    <span style="color:#A8A29E;font-size:.9rem">&#128269;</span>
+    <input type="text" id="searchInput" placeholder="Search stitches, fabrics, techniques..." autocomplete="off" />
   </div>
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <button class="menu-toggle" id="menuToggle">&#9776;</button>
 </header>
 
-<!-- ═══ APP SHELL ════════════════════════════════════════════════ -->
 <div class="app-shell">
+<nav class="sidebar" id="sidebar">
+  <div class="nav-group">
+    <div class="nav-group-label">Reference</div>
+    <button class="nav-link active" data-section="quickref"><span class="nav-dot" style="background:#C41E3A"></span>Quick Reference</button>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Machine Setup</div>
+    <button class="nav-link" data-section="controls"><span class="nav-dot" style="background:#D97706"></span>Machine Controls</button>
+    <button class="nav-link" data-section="threading"><span class="nav-dot" style="background:#D97706"></span>Threading Guide</button>
+    <button class="nav-link" data-section="feet"><span class="nav-dot" style="background:#7C3AED"></span>Presser Feet</button>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Stitches</div>
+    <button class="nav-link" data-section="utility"><span class="nav-dot" style="background:#1D4ED8"></span>Utility Stitches</button>
+    <button class="nav-link" data-section="stretch"><span class="nav-dot" style="background:#0F766E"></span>Stretch Stitches</button>
+    <button class="nav-link" data-section="decorative"><span class="nav-dot" style="background:#6D28D9"></span>Decorative Stitches</button>
+    <button class="nav-link" data-section="additional"><span class="nav-dot" style="background:#B45309"></span>Additional Stitches</button>
+    <button class="nav-link" data-section="buttonhole"><span class="nav-dot" style="background:#C41E3A"></span>Buttonholes</button>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Guides</div>
+    <button class="nav-link" data-section="fabric"><span class="nav-dot" style="background:#15803D"></span>Fabric &amp; Needle Guide</button>
+    <button class="nav-link" data-section="techniques"><span class="nav-dot" style="background:#0F766E"></span>Techniques &amp; Accessories</button>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Care</div>
+    <button class="nav-link" data-section="maintenance"><span class="nav-dot" style="background:#0F766E"></span>Maintenance</button>
+    <button class="nav-link" data-section="troubleshoot"><span class="nav-dot" style="background:#DC2626"></span>Troubleshooting</button>
+  </div>
+</nav>
 
-  <!-- ─── SIDEBAR ─────────────────────────────────────────────── -->
-  <nav class="sidebar" id="sidebar">
+<main class="main-content">
 
-    <div class="sidebar-section">
-      <div class="sidebar-label">Getting Started</div>
-      <button class="nav-link active" data-section="quickref">
-        <span class="nav-dot" style="background:#C41E3A"></span> Quick Reference
-      </button>
-      <button class="nav-link" data-section="controls">
-        <span class="nav-dot" style="background:#D97706"></span> Machine Controls
-      </button>
-      <button class="nav-link" data-section="feet">
-        <span class="nav-dot" style="background:#7C3AED"></span> Presser Feet
-      </button>
+<!-- QUICK REFERENCE -->
+<section class="section active" id="quickref">
+  <div class="section-header">
+    <div class="eyebrow" style="color:var(--red)">Singer 384 &middot; Model 18024000</div>
+    <h1 class="section-title">Quick Reference</h1>
+    <p class="section-desc">Every built-in stitch at a glance. Use the sidebar to navigate to any category for full technique detail, step-by-step instructions, and tips.</p>
+  </div>
+  <div class="info-box tip"><strong>Reading the table:</strong> Sel. = stitch selector position. W = width. L = length (S.S. = stretch stitch position). T = tension range. Search filters the table live.</div>
+  <div style="overflow-x:auto"><table class="quick-table"><thead><tr><th>Stitch</th><th>Category</th><th>Sel.</th><th>W</th><th>L</th><th>T</th><th>Foot</th><th>Best for</th></tr></thead><tbody id="quickTbody"></tbody></table></div>
+</section>
+
+<!-- MACHINE CONTROLS -->
+<section class="section" id="controls">
+  <div class="section-header">
+    <div class="eyebrow" style="color:var(--amber)">Setup</div>
+    <h1 class="section-title">Machine Controls</h1>
+    <p class="section-desc">How every dial, lever, and setting works and when to change it.</p>
+  </div>
+  <div class="controls-grid">
+    <div class="ctrl-card">
+      <h4>&#9881; Stitch Pattern Selector</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Turn the dial until the red indicator mark sits below the desired stitch number. Always raise the needle before turning the selector to avoid bending it.</p>
+      <div class="setting-row"><span class="setting-desc">Straight stitches</span><span class="setting-key" style="background:var(--blue)">6 &ndash; 8</span></div>
+      <div class="setting-row"><span class="setting-desc">Zigzag / overcasting</span><span class="setting-key" style="background:var(--blue)">5</span></div>
+      <div class="setting-row"><span class="setting-desc">Overedge stitch</span><span class="setting-key" style="background:var(--blue)">1</span></div>
+      <div class="setting-row"><span class="setting-desc">Herringbone / two-point shell</span><span class="setting-key" style="background:var(--teal)">2</span></div>
+      <div class="setting-row"><span class="setting-desc">Elastic / box stitch</span><span class="setting-key" style="background:var(--teal)">3</span></div>
+      <div class="setting-row"><span class="setting-desc">Smocking / multiple zigzag</span><span class="setting-key" style="background:var(--purple)">4</span></div>
+      <div class="setting-row"><span class="setting-desc">Zigzag / satin / rick-rack</span><span class="setting-key" style="background:var(--blue)">5</span></div>
+      <div class="setting-row"><span class="setting-desc">Blind hem / overcast stretch / lace</span><span class="setting-key" style="background:var(--purple)">9</span></div>
+      <div class="setting-row"><span class="setting-desc">Shell stitch / serging</span><span class="setting-key" style="background:var(--teal)">10</span></div>
+      <div class="setting-row"><span class="setting-desc">Stretch patching / fagoting</span><span class="setting-key" style="background:var(--teal)">11</span></div>
+      <div class="setting-row"><span class="setting-desc">Two-point box</span><span class="setting-key" style="background:var(--teal)">12</span></div>
+      <div class="setting-row"><span class="setting-desc">Decorative stitch patterns</span><span class="setting-key" style="background:var(--purple)">13 &ndash; 16</span></div>
+      <div class="setting-row"><span class="setting-desc">Buttonhole</span><span class="setting-key" style="background:var(--red)">D (BH)</span></div>
     </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">Stitches</div>
-      <button class="nav-link" data-section="utility">
-        <span class="nav-dot" style="background:#1D4ED8"></span> Utility Stitches
-      </button>
-      <button class="nav-link" data-section="stretch">
-        <span class="nav-dot" style="background:#0F766E"></span> Stretch Stitches
-      </button>
-      <button class="nav-link" data-section="decorative">
-        <span class="nav-dot" style="background:#6D28D9"></span> Decorative Stitches
-      </button>
-      <button class="nav-link" data-section="additional">
-        <span class="nav-dot" style="background:#B45309"></span> Additional Stitches
-      </button>
-      <button class="nav-link" data-section="buttonhole">
-        <span class="nav-dot" style="background:#C41E3A"></span> Buttonholes
-      </button>
+    <div class="ctrl-card">
+      <h4>&#8596; Stitch Width</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Larger number = wider stitch. Raise needle before adjusting. The &triangle; mark on the dial shows the twin-needle safe range. <strong>Critical:</strong> Foot C requires width 5.0&ndash;6.5 or the needle will break.</p>
+      <div class="setting-row"><span class="setting-desc">Straight stitch foot H (must be 0)</span><span class="setting-key" style="background:var(--ink)">0</span></div>
+      <div class="setting-row"><span class="setting-desc">Narrow / decorative</span><span class="setting-key" style="background:var(--ink)">1 &ndash; 3</span></div>
+      <div class="setting-row"><span class="setting-desc">Medium zigzag</span><span class="setting-key" style="background:var(--ink)">3 &ndash; 5</span></div>
+      <div class="setting-row"><span class="setting-desc">Wide overcasting / Foot C minimum</span><span class="setting-key" style="background:var(--ink)">5 &ndash; 6.5</span></div>
+      <div class="setting-row"><span class="setting-desc">Straight stitch (auto-fixed)</span><span class="setting-key" style="background:var(--ink)">6.5</span></div>
     </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">Care</div>
-      <button class="nav-link" data-section="maintenance">
-        <span class="nav-dot" style="background:#0F766E"></span> Maintenance
-      </button>
-      <button class="nav-link" data-section="troubleshoot">
-        <span class="nav-dot" style="background:#DC2626"></span> Troubleshooting
-      </button>
+    <div class="ctrl-card">
+      <h4>&#8597; Stitch Length</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Larger number = longer stitch. Raise presser foot before turning. S.S. is used for all stretch stitches. BH zone is used for buttonholes and some decorative patterns.</p>
+      <div class="setting-row"><span class="setting-desc">Satin / very dense coverage</span><span class="setting-key" style="background:var(--ink)">0.5 &ndash; 1</span></div>
+      <div class="setting-row"><span class="setting-desc">Fine fabrics</span><span class="setting-key" style="background:var(--ink)">1 &ndash; 1.5</span></div>
+      <div class="setting-row"><span class="setting-desc">Standard sewing</span><span class="setting-key" style="background:var(--ink)">2 &ndash; 3</span></div>
+      <div class="setting-row"><span class="setting-desc">Topstitching / basting</span><span class="setting-key" style="background:var(--ink)">3 &ndash; 4</span></div>
+      <div class="setting-row"><span class="setting-desc">All stretch stitches</span><span class="setting-key" style="background:var(--teal)">S.S.</span></div>
+      <div class="setting-row"><span class="setting-desc">Buttonhole / some decorative</span><span class="setting-key" style="background:var(--red)">BH zone</span></div>
     </div>
-
-  </nav>
-
-  <!-- ─── MAIN CONTENT ─────────────────────────────────────────── -->
-  <main class="main-content">
-
-    <!-- ═══ QUICK REFERENCE ══════════════════════════════════════ -->
-    <section class="section active" id="quickref">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--red)">Singer 384 · Model 18024000</div>
-        <h1 class="section-title">Quick Reference</h1>
-        <p class="section-desc">Every built-in stitch at a glance. Selector position, width, length, tension, and recommended foot.</p>
+    <div class="ctrl-card">
+      <h4>&#128295; Pressure Adjusting Lever</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Controls how firmly the foot clamps the fabric. Located on the left side of the machine head.</p>
+      <table class="pressure-table" style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+        <thead><tr><th>Pos.</th><th>Use when</th></tr></thead>
+        <tbody>
+          <tr><td><span class="p-num" style="background:var(--ink)">3</span></td><td><strong>Normal</strong> &mdash; all standard sewing</td></tr>
+          <tr><td><span class="p-num" style="background:var(--blue)">2</span></td><td>Applique, cut work, draw work, basting</td></tr>
+          <tr><td><span class="p-num" style="background:var(--teal)">1</span></td><td>Chiffon, lace, organdy, fine fabrics, velour, stretch knits</td></tr>
+          <tr><td><span class="p-num" style="background:var(--amber)">0</span></td><td>Darning and free-motion embroidery (feed dogs also dropped)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ctrl-card">
+      <h4>&#12336; Thread Tension Dial</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Higher number = tighter top thread. Always test on a scrap first.</p>
+      <div class="tension-visual">
+        <div class="tension-state" style="background:var(--red-light)"><div class="t-label" style="color:var(--red)">Too Tight</div><div class="t-icon">&#11014;</div><div class="t-action" style="color:var(--red)">Lower the number</div><div class="t-sub">Bobbin thread shows on top</div></div>
+        <div class="tension-state" style="background:var(--green-light)"><div class="t-label" style="color:var(--green)">Correct</div><div class="t-icon">&#9989;</div><div class="t-action" style="color:var(--green)">Threads locked in middle</div><div class="t-sub">Even seam on both sides</div></div>
+        <div class="tension-state" style="background:var(--blue-light)"><div class="t-label" style="color:var(--blue)">Too Loose</div><div class="t-icon">&#11015;</div><div class="t-action" style="color:var(--blue)">Raise the number</div><div class="t-sub">Needle thread shows underneath</div></div>
       </div>
+    </div>
+    <div class="ctrl-card">
+      <h4>&#128062; Feed Dogs</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Drop feed lever is under the free arm on the back of the machine. To raise after dropping: push lever, then turn handwheel toward you.</p>
+      <div class="setting-row"><span class="setting-desc">Normal sewing</span><span class="setting-key" style="background:#15803D">Raised</span></div>
+      <div class="setting-row"><span class="setting-desc">Darning / free-motion embroidery</span><span class="setting-key" style="background:var(--amber)">Dropped</span></div>
+      <div class="setting-row"><span class="setting-desc">Button sewing</span><span class="setting-key" style="background:var(--amber)">Dropped</span></div>
+    </div>
+    <div class="ctrl-card">
+      <h4>&#9878; Feed Balancing Dial</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Only used with stretch stitches at the S.S. length setting. Corrects pattern distortion on specific fabrics.</p>
+      <div class="setting-row"><span class="setting-desc">Patterns stretched / drawn out</span><span class="setting-key" style="background:var(--ink)">Turn &rarr; &minus;</span></div>
+      <div class="setting-row"><span class="setting-desc">Patterns compressed / crowded</span><span class="setting-key" style="background:var(--ink)">Turn &rarr; +</span></div>
+    </div>
+    <div class="ctrl-card">
+      <h4>&#128260; Reverse Stitch Control</h4>
+      <p style="font-size:.875rem;color:var(--ink-soft);margin-bottom:.75rem">Press and hold to sew in reverse. Release to return forward. Use to lock the start and end of all seams with 3&ndash;4 backstitches.</p>
+      <div class="info-box tip" style="margin:0;font-size:.82rem"><strong>When not to backstitch:</strong> stretch stitches (the triple stitch locks itself), corded buttonholes (the cord locks the end), and free-motion darning/embroidery.</div>
+    </div>
+  </div>
+</section>
 
-      <div class="info-box tip">
-        <strong>How to read this table</strong>
-        Selector = dial position on the front of the machine. W = stitch width. L = stitch length (S.S. = stretch stitch position). T = needle thread tension. Use the foot column to choose the right presser foot.
+<!-- THREADING GUIDE -->
+<section class="section" id="threading">
+  <div class="section-header">
+    <div class="eyebrow" style="color:var(--amber)">Setup</div>
+    <h1 class="section-title">Threading Guide</h1>
+    <p class="section-desc">Step-by-step instructions for winding and inserting the bobbin, threading the machine, and drawing up the bobbin thread.</p>
+  </div>
+  <div class="info-box warn"><strong>Before threading:</strong> always turn off the power switch. Keep fingers away from the needle at all times.</div>
+  <div class="threading-grid">
+    <div class="thread-card">
+      <div class="thread-card-header" style="background:var(--amber-light);color:var(--amber)">&#9312; Winding the Bobbin</div>
+      <div class="thread-steps">
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">1</span><span>Lift the horizontal spool pin and place a spool on it. Attach the large spool holder firmly against the spool.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">2</span><span>Pull the handwheel out to the right &mdash; this disengages the needle mechanism from the bobbin winder.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">3</span><span>Draw thread from spool, around the bobbin winding thread guide, and through the hole in the bobbin from inside to outside.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">4</span><span>Place bobbin on the spindle and push to the right to engage.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">5</span><span>Hold the free thread end and press the foot controller a few turns. Trim the thread tail close to the bobbin hole.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">6</span><span>Press the foot controller. The bobbin stops automatically when full.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--amber)">7</span><span>Move spindle left, trim thread, and push handwheel back in to re-engage the needle.</span></div>
       </div>
-
-      <div style="overflow-x:auto">
-        <table class="quick-table" id="quickTable">
-          <thead>
-            <tr>
-              <th>Stitch</th>
-              <th>Category</th>
-              <th>Sel.</th>
-              <th>Width</th>
-              <th>Length</th>
-              <th>Tension</th>
-              <th>Foot</th>
-            </tr>
-          </thead>
-          <tbody id="quickTableBody"></tbody>
-        </table>
+    </div>
+    <div class="thread-card">
+      <div class="thread-card-header" style="background:var(--teal-light);color:var(--teal)">&#9313; Inserting the Bobbin</div>
+      <div class="thread-steps">
+        <div class="thread-step"><span class="step-num" style="background:var(--teal)">1</span><span>Slide the hook cover plate release button to the right and remove the cover plate.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--teal)">2</span><span>Place bobbin in the holder with thread running counterclockwise (viewed from the front).</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--teal)">3</span><span>Guide thread into the front notch on the bobbin holder.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--teal)">4</span><span>Draw thread left, sliding it between the tension spring blades until it slips into the second notch.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--teal)">5</span><span>Pull out about 15 cm (6") of thread and attach the hook cover plate.</span></div>
       </div>
-    </section>
-
-    <!-- ═══ MACHINE CONTROLS ══════════════════════════════════════ -->
-    <section class="section" id="controls">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--amber)">Setup</div>
-        <h1 class="section-title">Machine Controls</h1>
-        <p class="section-desc">How every dial, lever, and setting affects your sewing.</p>
+    </div>
+    <div class="thread-card">
+      <div class="thread-card-header" style="background:var(--blue-light);color:var(--blue)">&#9314; Threading the Machine (Upper Thread)</div>
+      <div class="thread-steps">
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">1</span><span>Raise the take-up lever to its highest position by turning the handwheel counterclockwise toward you.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">2</span><span>Raise the presser foot lifter &mdash; this opens the tension discs so thread seats properly.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">3</span><span>Place thread spool so thread comes off from the bottom toward the front of the machine.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">4</span><span>Draw thread through the upper thread guide.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">5</span><span>Draw thread down and around the check spring holder (the U-shaped channel).</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">6</span><span>Draw thread up to the take-up lever and through the take-up lever eye.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--blue)">7</span><span>Thread the needle from front to back, or use the built-in needle threader.</span></div>
       </div>
-
-      <div class="controls-grid">
-
-        <div class="control-card">
-          <h4>⚙️ Stitch Pattern Selector</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">Turn until the red indicator mark is below the desired stitch number. Raise the needle before turning.</p>
-          <div class="control-settings">
-            <div class="setting-row">
-              <span class="setting-desc">Straight stitches</span>
-              <span class="setting-key" style="background:var(--blue);color:white">6 – 8</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Zigzag / overcasting</span>
-              <span class="setting-key" style="background:var(--blue);color:white">5</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Overedge stitch</span>
-              <span class="setting-key" style="background:var(--blue);color:white">1</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Stretch / decorative</span>
-              <span class="setting-key" style="background:var(--teal);color:white">2 – 16</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Buttonhole</span>
-              <span class="setting-key" style="background:var(--red);color:white">D (BH)</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="control-card">
-          <h4>↔ Stitch Width</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">Larger number = wider stitch. Raise needle before adjusting. The △ mark shows twin-needle range. Always set to 5.0–6.5 when using Foot C to prevent needle breakage.</p>
-          <div class="control-settings">
-            <div class="setting-row">
-              <span class="setting-desc">Narrow / zigzag only</span>
-              <span class="setting-key" style="background:var(--ink);color:white">1 – 3</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Medium</span>
-              <span class="setting-key" style="background:var(--ink);color:white">3 – 5</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Wide (max)</span>
-              <span class="setting-key" style="background:var(--ink);color:white">5 – 6.5</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Straight stitch only</span>
-              <span class="setting-key" style="background:var(--ink);color:white">6.5 fixed</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="control-card">
-          <h4>↕ Stitch Length</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">Larger number = longer stitch. Raise presser foot before adjusting. Set to S.S. for all stretch stitches. The BH zone is used for buttonholes.</p>
-          <div class="control-settings">
-            <div class="setting-row">
-              <span class="setting-desc">Dense / satin</span>
-              <span class="setting-key" style="background:var(--ink);color:white">0.5 – 1</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Normal sewing</span>
-              <span class="setting-key" style="background:var(--ink);color:white">1.5 – 3</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Long / basting</span>
-              <span class="setting-key" style="background:var(--ink);color:white">3 – 4</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">All stretch stitches</span>
-              <span class="setting-key" style="background:var(--teal);color:white">S.S.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="control-card">
-          <h4>🔧 Pressure Adjusting Lever</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">Controls how firmly the presser foot presses down on the fabric.</p>
-          <table class="pressure-table">
-            <thead><tr><th>Pos.</th><th>Use case</th></tr></thead>
-            <tbody>
-              <tr>
-                <td><span class="pressure-num" style="background:var(--ink)">3</span></td>
-                <td><strong>Normal</strong> — all regular sewing</td>
-              </tr>
-              <tr>
-                <td><span class="pressure-num" style="background:var(--blue)">2</span></td>
-                <td>Appliqué, cut work, draw work, basting</td>
-              </tr>
-              <tr>
-                <td><span class="pressure-num" style="background:var(--teal)">1</span></td>
-                <td>Chiffon, lace, organdy, fine fabrics, velour, stretch knits</td>
-              </tr>
-              <tr>
-                <td><span class="pressure-num" style="background:var(--amber)">0</span></td>
-                <td>Darning, free-motion embroidery (feed dogs must also be dropped)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="control-card">
-          <h4>〰 Tension Dial</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">Higher number = tighter top thread. Results depend on fabric thickness, layers, and stitch type. Always test on a scrap first.</p>
-          <div class="tension-visual">
-            <div class="tension-state" style="background:var(--red-light)">
-              <div class="label" style="color:var(--red)">Too Tight</div>
-              <div class="tension-diagram">⬆️</div>
-              <div class="action" style="color:var(--red)">Lower the number</div>
-              <div style="font-size:.75rem;color:var(--ink-muted);margin-top:.25rem">Bobbin thread shows on top</div>
-            </div>
-            <div class="tension-state" style="background:#F0FDF4">
-              <div class="label" style="color:#15803D">Correct</div>
-              <div class="tension-diagram">✅</div>
-              <div class="action" style="color:#15803D">Threads locked in middle</div>
-              <div style="font-size:.75rem;color:var(--ink-muted);margin-top:.25rem">Even seam on both sides</div>
-            </div>
-            <div class="tension-state" style="background:var(--blue-light)">
-              <div class="label" style="color:var(--blue)">Too Loose</div>
-              <div class="tension-diagram">⬇️</div>
-              <div class="action" style="color:var(--blue)">Raise the number</div>
-              <div style="font-size:.75rem;color:var(--ink-muted);margin-top:.25rem">Needle thread shows underneath</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="control-card">
-          <h4>🐾 Feed Dogs</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">The drop feed lever is under the free arm on the back of the machine.</p>
-          <div class="control-settings">
-            <div class="setting-row">
-              <span class="setting-desc">Normal sewing</span>
-              <span class="setting-key" style="background:#15803D;color:white">Raised</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Darning / embroidery</span>
-              <span class="setting-key" style="background:var(--amber);color:white">Dropped</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Button sewing</span>
-              <span class="setting-key" style="background:var(--amber);color:white">Dropped</span>
-            </div>
-          </div>
-          <div class="info-box note" style="margin-top:.75rem;margin-bottom:0;font-size:.82rem">
-            To raise after dropping: push lever, then turn handwheel toward you.
-          </div>
-        </div>
-
+    </div>
+    <div class="thread-card">
+      <div class="thread-card-header" style="background:var(--purple-light);color:var(--purple)">&#9315; Built-in Needle Threader</div>
+      <div class="thread-steps">
+        <div class="thread-step"><span class="step-num" style="background:var(--purple)">1</span><span>Raise needle to highest position. Lower presser foot.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--purple)">2</span><span>Pull the threader knob all the way down.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--purple)">3</span><span>Turn the knob in the arrow direction &mdash; the hook enters the needle eye.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--purple)">4</span><span>Lead the thread around the guide and under the hook.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--purple)">5</span><span>Turn the knob back &mdash; the thread loop pulls through the needle eye.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--purple)">6</span><span>Use a seam ripper tip to pull the loop fully through if needed.</span></div>
       </div>
-    </section>
-
-    <!-- ═══ PRESSER FEET ══════════════════════════════════════════ -->
-    <section class="section" id="feet">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--purple)">Accessories</div>
-        <h1 class="section-title">Presser Feet</h1>
-        <p class="section-desc">Each foot is designed for specific stitches and fabrics. Attach by pressing the snap-on button on the back of the foot holder.</p>
+    </div>
+    <div class="thread-card">
+      <div class="thread-card-header" style="background:var(--red-light);color:var(--red)">&#9316; Drawing Up the Bobbin Thread</div>
+      <div class="thread-steps">
+        <div class="thread-step"><span class="step-num" style="background:var(--red)">1</span><span>Hold the needle thread lightly with your left hand.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--red)">2</span><span>Turn the handwheel counterclockwise one full turn &mdash; the needle descends and rises, catching the bobbin thread.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--red)">3</span><span>Pull the needle thread upward &mdash; a loop of bobbin thread will come up through the needle plate opening.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--red)">4</span><span>Pull both threads 10&ndash;15 cm (4&ndash;6") toward the rear before beginning to sew.</span></div>
       </div>
-
-      <div class="info-box warning">
-        <strong>⚠ Foot C Width Warning</strong>
-        When using the overedge foot (C), always set stitch width to 5.0–6.5. A narrower setting will cause the needle to strike the foot and break.
+    </div>
+    <div class="thread-card">
+      <div class="thread-card-header" style="background:var(--cream-dark);color:var(--ink)">&#9317; Needle Insertion</div>
+      <div class="thread-steps">
+        <div class="thread-step"><span class="step-num" style="background:var(--ink)">1</span><span>Turn off power. Raise needle to its highest position.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--ink)">2</span><span>Loosen the needle clamp screw (counterclockwise).</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--ink)">3</span><span>Insert needle with the <strong>flat side facing the rear</strong>. Push all the way up as far as it will go.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--ink)">4</span><span>Tighten the clamp screw firmly.</span></div>
+        <div class="thread-step"><span class="step-num" style="background:var(--ink)">5</span><span>Check for bending: lay needle flat side down on a flat surface. The gap should be even from shank to tip. Never use a bent needle.</span></div>
       </div>
+      <div class="info-box warn" style="margin:.75rem 1.25rem 1rem;font-size:.82rem"><strong>Needle sizes:</strong> Sheer = 9&ndash;11 &nbsp;|&nbsp; Light/medium wovens = 11&ndash;14 &nbsp;|&nbsp; Heavy = 16&ndash;18 &nbsp;|&nbsp; Knits = 11&ndash;14 ballpoint &nbsp;|&nbsp; Spandex = 11 stretch</div>
+    </div>
+  </div>
+</section>
 
-      <div class="feet-grid" id="feetGrid"></div>
-    </section>
+<!-- PRESSER FEET -->
+<section class="section" id="feet">
+  <div class="section-header">
+    <div class="eyebrow" style="color:var(--purple)">Accessories</div>
+    <h1 class="section-title">Presser Feet</h1>
+    <p class="section-desc">The 384 uses snap-on presser feet. Attach by placing the foot pin just below the groove on the foot holder, then lower the presser bar to lock it in place.</p>
+  </div>
+  <div class="info-box warn"><strong>&#9888; Foot C Width Warning</strong> When Foot C is attached, stitch width must be 5.0&ndash;6.5. A narrower setting will cause the needle to strike the foot and break.</div>
+  <div class="feet-grid" id="feetGrid"></div>
+</section>
 
-    <!-- ═══ UTILITY STITCHES ══════════════════════════════════════ -->
-    <section class="section" id="utility">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--blue)">Category</div>
-        <h1 class="section-title">Utility Stitches</h1>
-        <p class="section-desc">Everyday construction stitches for seaming, finishing, and general sewing.</p>
-      </div>
-      <div class="cards-grid" id="utilityCards"></div>
-    </section>
+<!-- STITCH SECTIONS -->
+<section class="section" id="utility">
+  <div class="section-header"><div class="eyebrow" style="color:var(--blue)">Utility Stitches</div><h1 class="section-title">Everyday Construction</h1><p class="section-desc">The workhorses &mdash; seaming, finishing, and general construction on woven fabrics. Each entry includes step-by-step technique instructions and tips.</p></div>
+  <div class="wiki-list" id="utilityList"></div>
+</section>
 
-    <!-- ═══ STRETCH STITCHES ══════════════════════════════════════ -->
-    <section class="section" id="stretch">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--teal)">Category</div>
-        <h1 class="section-title">Stretch Stitches</h1>
-        <p class="section-desc">Built for knit fabrics, activewear, and anywhere elasticity is needed. Set stitch length to the S.S. position for all stretch stitches.</p>
-      </div>
-      <div class="info-box tip">
-        <strong>Stretch Stitch Balance</strong>
-        If patterns look uneven on a specific fabric, adjust with the feed balancing dial. Turn toward "−" if stitches are stretched out; toward "+" if compressed.
-      </div>
-      <div class="cards-grid" id="stretchCards"></div>
-    </section>
+<section class="section" id="stretch">
+  <div class="section-header"><div class="eyebrow" style="color:var(--teal)">Stretch Stitches</div><h1 class="section-title">Knits &amp; Stretch Fabrics</h1><p class="section-desc">Built for knits, activewear, and anything that needs to stretch without popping a seam. Set length to S.S. position for all stretch stitches.</p></div>
+  <div class="info-box tip"><strong>Stretch Stitch Balance</strong> If patterns look uneven, adjust the feed balancing dial &mdash; toward "&minus;" if stitches are drawn out, "+" if compressed.</div>
+  <div class="wiki-list" id="stretchList"></div>
+</section>
 
-    <!-- ═══ DECORATIVE STITCHES ═══════════════════════════════════ -->
-    <section class="section" id="decorative">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--purple)">Category</div>
-        <h1 class="section-title">Decorative Stitches</h1>
-        <p class="section-desc">Ornamental and specialty stitches for garment embellishment, heirloom work, and fabric joining techniques.</p>
-      </div>
-      <div class="cards-grid" id="decorativeCards"></div>
-    </section>
+<section class="section" id="decorative">
+  <div class="section-header"><div class="eyebrow" style="color:var(--purple)">Decorative Stitches</div><h1 class="section-title">Embellishment &amp; Specialty</h1><p class="section-desc">Ornamental patterns, heirloom techniques, and specialty joining methods.</p></div>
+  <div class="wiki-list" id="decorativeList"></div>
+</section>
 
-    <!-- ═══ ADDITIONAL STITCHES ═══════════════════════════════════ -->
-    <section class="section" id="additional">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--amber)">Category</div>
-        <h1 class="section-title">Additional Stitches</h1>
-        <p class="section-desc">Specialty techniques requiring specific presser foot, pressure, or feed dog settings.</p>
-      </div>
-      <div class="cards-grid" id="additionalCards"></div>
-    </section>
+<section class="section" id="additional">
+  <div class="section-header"><div class="eyebrow" style="color:var(--amber)">Additional Stitches</div><h1 class="section-title">Specialty Techniques</h1><p class="section-desc">These require specific foot, pressure, or feed dog settings different from standard sewing.</p></div>
+  <div class="wiki-list" id="additionalList"></div>
+</section>
 
-    <!-- ═══ BUTTONHOLES ═══════════════════════════════════════════ -->
-    <section class="section" id="buttonhole">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--red)">Technique</div>
-        <h1 class="section-title">Buttonholes</h1>
-        <p class="section-desc">Automatic and manual buttonhole methods. Always make a test on scrap fabric first.</p>
-      </div>
-      <div class="cards-grid" id="buttonholeCards"></div>
+<section class="section" id="buttonhole">
+  <div class="section-header"><div class="eyebrow" style="color:var(--red)">Buttonholes</div><h1 class="section-title">Buttonhole Stitching</h1><p class="section-desc">Always test on a folded scrap of the same fabric before working on your garment.</p></div>
+  <div class="wiki-list" id="buttonholeList"></div>
+</section>
 
-      <div style="margin-top:2rem">
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:1rem">Automatic Buttonhole Steps</h3>
-        <div class="maint-steps">
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">1</span>
-            <span class="step-text">Attach foot R. Make sure the groove on the foot holder catches the pin on the foot when you lower the presser foot.</span>
-          </div>
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">2</span>
-            <span class="step-text">Place the button in the rear button holder. The holder takes buttons up to 1.0" (2.5 cm) in diameter.</span>
-          </div>
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">3</span>
-            <span class="step-text">Pull the buttonhole lever down as far as it will go.</span>
-          </div>
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">4</span>
-            <span class="step-text">Draw both threads left under the foot. Lower needle at starting point, then lower the foot.</span>
-          </div>
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">5</span>
-            <span class="step-text">Sew slowly. The machine stops automatically when the buttonhole is complete.</span>
-          </div>
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">6</span>
-            <span class="step-text">Remove fabric, place a pin at each bartack, and cut the opening with the buttonhole opener.</span>
-          </div>
-          <div class="maint-step">
-            <span class="step-num" style="background:var(--red);color:white">7</span>
-            <span class="step-text">To sew another buttonhole: turn selector off BH, then back to D to reset.</span>
-          </div>
-        </div>
-      </div>
-    </section>
+<!-- FABRIC GUIDE -->
+<section class="section" id="fabric">
+  <div class="section-header"><div class="eyebrow" style="color:var(--green)">Reference Guide</div><h1 class="section-title">Fabric, Needle &amp; Thread Guide</h1><p class="section-desc">Match your fabric to the right needle size, thread type, and stitch length. Always test on a scrap before sewing.</p></div>
+  <div class="info-box tip"><strong>Rule of thumb:</strong> finer fabric = smaller needle number. Stretch fabrics = ballpoint or stretch needle. When in doubt, size up one needle and test on a scrap.</div>
+  <div class="fabric-table-wrap"><table class="fabric-table"><thead><tr><th>Fabric</th><th>Weight</th><th>Needle Type</th><th>Size</th><th>Thread</th><th>Length</th><th>Pressure</th><th>Notes</th></tr></thead><tbody id="fabricTbody"></tbody></table></div>
+</section>
 
-    <!-- ═══ MAINTENANCE ═══════════════════════════════════════════ -->
-    <section class="section" id="maintenance">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--teal)">Care</div>
-        <h1 class="section-title">Maintenance</h1>
-        <p class="section-desc">Regular cleaning and oiling keeps the 384 running smoothly. Always unplug before any maintenance.</p>
-      </div>
+<!-- TECHNIQUES -->
+<section class="section" id="techniques">
+  <div class="section-header"><div class="eyebrow" style="color:var(--teal)">How-to Guides</div><h1 class="section-title">Techniques &amp; Accessories</h1><p class="section-desc">Detailed guides for optional attachments and technique-specific workflows.</p></div>
+  <div class="tech-grid" id="techGrid"></div>
+</section>
 
-      <div class="info-box warning">
-        <strong>Always unplug first.</strong> Never oil, clean, or adjust the machine while it is connected to power.
-      </div>
+<!-- MAINTENANCE -->
+<section class="section" id="maintenance">
+  <div class="section-header"><div class="eyebrow" style="color:var(--teal)">Care</div><h1 class="section-title">Maintenance</h1><p class="section-desc">Regular cleaning and oiling prevents most sewing problems and extends machine life. Always unplug before any maintenance.</p></div>
+  <div class="info-box warn"><strong>Always unplug first.</strong> Never oil, clean, or adjust while connected to power.</div>
+  <div class="maint-grid">
+    <div class="maint-card"><h4>&#129452; Oiling &mdash; At least once a year</h4><div class="maint-steps"><div class="maint-step"><span class="step-num" style="background:var(--amber);color:white">1</span><span class="step-text">Unplug machine and open the face cover.</span></div><div class="maint-step"><span class="step-num" style="background:var(--amber);color:white">2</span><span class="step-text">Apply 1&ndash;2 drops of sewing machine oil to the two marked oil points inside the face cover.</span></div><div class="maint-step"><span class="step-num" style="background:var(--amber);color:white">3</span><span class="step-text">Wipe away all excess oil &mdash; excess oil stains fabric.</span></div><div class="maint-step"><span class="step-num" style="background:var(--amber);color:white">4</span><span class="step-text">Run machine briefly on scrap fabric before sewing a project.</span></div></div><div class="info-box tip" style="margin-top:.75rem;margin-bottom:0;font-size:.82rem">Also oil before first use after any long idle period &mdash; especially relevant in Florida humidity where parts can stiffen.</div></div>
+    <div class="maint-card"><h4>&#129529; Bobbin Area &mdash; Clean regularly</h4><div class="maint-steps"><div class="maint-step"><span class="step-num" style="background:var(--teal);color:white">1</span><span class="step-text">Slide hook cover plate release button right, remove cover plate.</span></div><div class="maint-step"><span class="step-num" style="background:var(--teal);color:white">2</span><span class="step-text">Remove the bobbin.</span></div><div class="maint-step"><span class="step-num" style="background:var(--teal);color:white">3</span><span class="step-text">Brush out all lint with included lint brush or small vacuum.</span></div><div class="maint-step"><span class="step-num" style="background:var(--teal);color:white">4</span><span class="step-text">Reinsert bobbin (thread counterclockwise) and replace cover plate.</span></div></div><div class="info-box note" style="margin-top:.75rem;margin-bottom:0;font-size:.82rem">Clean after every major project, or any time the machine sounds louder than usual.</div></div>
+    <div class="maint-card"><h4>&#9881; Shuttle Race &amp; Feed Dogs &mdash; Deep clean</h4><div class="maint-steps"><div class="maint-step"><span class="step-num" style="background:var(--blue);color:white">1</span><span class="step-text">Remove presser foot and needle. Open face cover.</span></div><div class="maint-step"><span class="step-num" style="background:var(--blue);color:white">2</span><span class="step-text">Unscrew needle plate, remove it, take out bobbin.</span></div><div class="maint-step"><span class="step-num" style="background:var(--blue);color:white">3</span><span class="step-text">Lift and remove the bobbin holder.</span></div><div class="maint-step"><span class="step-num" style="background:var(--blue);color:white">4</span><span class="step-text">Brush lint from feed dogs and hook race. Wipe with a soft dry cloth.</span></div><div class="maint-step"><span class="step-num" style="background:var(--blue);color:white">5</span><span class="step-text">Reinsert bobbin holder (knob fits next to stopper in hook race). Replace needle plate.</span></div></div></div>
+    <div class="maint-card"><h4>&#128161; Light Bulb Replacement</h4><div class="maint-steps"><div class="maint-step"><span class="step-num" style="background:var(--purple);color:white">1</span><span class="step-text">Unplug machine. Bulb may be <strong>hot</strong> &mdash; protect your fingers.</span></div><div class="maint-step"><span class="step-num" style="background:var(--purple);color:white">2</span><span class="step-text">Open the face cover.</span></div><div class="maint-step"><span class="step-num" style="background:var(--purple);color:white">3</span><span class="step-text">Push bulb up and turn counterclockwise to remove.</span></div><div class="maint-step"><span class="step-num" style="background:var(--purple);color:white">4</span><span class="step-text">Install new 15W bulb by pushing up and turning clockwise.</span></div></div></div>
+    <div class="maint-card"><h4>&#129525; Replacement Parts</h4><table class="parts-table" style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)"><thead><tr><th>Part</th><th>Number</th></tr></thead><tbody><tr><td>Bobbins (Sears stock no.)</td><td class="mono">#6870</td></tr><tr><td>Bobbins (parts no.)</td><td class="mono">102869107</td></tr><tr><td>Light bulb</td><td class="mono">15W push-twist</td></tr><tr><td>Foot controller</td><td class="mono">YC-482J-1 or TJC-150</td></tr><tr><td>Overedge foot C</td><td class="mono">822801001</td></tr><tr><td>Zigzag foot A</td><td class="mono">685502019</td></tr><tr><td>Satin stitch foot F</td><td class="mono">822804118</td></tr><tr><td>Blind hem foot G</td><td class="mono">820817015</td></tr><tr><td>Auto buttonhole foot R</td><td class="mono">753801004</td></tr><tr><td>Walking foot (optional)</td><td class="mono">214872011</td></tr><tr><td>Hemmer foot 2mm (optional)</td><td class="mono">200013105</td></tr><tr><td>Zipper foot E (optional)</td><td class="mono">829801002</td></tr><tr><td>Buttonhole foot B (optional)</td><td class="mono">820801016</td></tr></tbody></table></div>
+  </div>
+</section>
 
-      <div class="maint-grid">
+<!-- TROUBLESHOOTING -->
+<section class="section" id="troubleshoot">
+  <div class="section-header"><div class="eyebrow" style="color:var(--red)">Help</div><h1 class="section-title">Troubleshooting</h1><p class="section-desc">Click any problem for the most likely causes. Most issues trace back to threading, tension, or the needle.</p></div>
+  <div class="trouble-list" id="troubleList"></div>
+</section>
 
-        <div class="maint-card">
-          <h4><span style="font-size:1.2rem">🧴</span> Oiling</h4>
-          <div class="maint-steps">
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--amber);color:white">1</span>
-              <span class="step-text">Unplug the machine and open the face cover.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--amber);color:white">2</span>
-              <span class="step-text">Apply 1–2 drops of sewing machine oil to the two marked oil points inside the face cover.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--amber);color:white">3</span>
-              <span class="step-text">Wipe away any excess oil — leftover oil stains fabric.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--amber);color:white">4</span>
-              <span class="step-text">Run machine briefly on scrap fabric before sewing a project.</span>
-            </div>
-          </div>
-          <div class="info-box note" style="margin-top:.75rem;margin-bottom:0;font-size:.82rem">
-            Oil at least once a year, or before use after a long idle period.
-          </div>
-        </div>
-
-        <div class="maint-card">
-          <h4><span style="font-size:1.2rem">🧹</span> Bobbin Area Cleaning</h4>
-          <div class="maint-steps">
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--teal);color:white">1</span>
-              <span class="step-text">Slide the hook cover plate release button to the right and remove the cover plate.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--teal);color:white">2</span>
-              <span class="step-text">Take out the bobbin.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--teal);color:white">3</span>
-              <span class="step-text">Brush out all lint and dust with a lint brush or vacuum.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--teal);color:white">4</span>
-              <span class="step-text">Reinsert bobbin (thread running counterclockwise) and replace cover plate.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="maint-card">
-          <h4><span style="font-size:1.2rem">⚙️</span> Shuttle Race &amp; Feed Dogs</h4>
-          <div class="maint-steps">
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--blue);color:white">1</span>
-              <span class="step-text">Remove presser foot and needle. Open face cover and unscrew the needle plate.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--blue);color:white">2</span>
-              <span class="step-text">Remove the needle plate and take out the bobbin.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--blue);color:white">3</span>
-              <span class="step-text">Lift and remove the bobbin holder.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--blue);color:white">4</span>
-              <span class="step-text">Brush lint from feed dogs and the hook race. Wipe gently with a soft dry cloth.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--blue);color:white">5</span>
-              <span class="step-text">Reinsert bobbin holder so the knob fits next to the stopper in the hook race. Replace needle plate and screw.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="maint-card">
-          <h4><span style="font-size:1.2rem">💡</span> Light Bulb</h4>
-          <div class="maint-steps">
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--purple);color:white">1</span>
-              <span class="step-text">Unplug the machine. The bulb may be HOT — protect your fingers.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--purple);color:white">2</span>
-              <span class="step-text">Open the face cover.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--purple);color:white">3</span>
-              <span class="step-text">Push the bulb up and turn it counterclockwise to remove.</span>
-            </div>
-            <div class="maint-step">
-              <span class="step-num" style="background:var(--purple);color:white">4</span>
-              <span class="step-text">Install the new bulb (15W, same type) by pushing up and turning clockwise.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="maint-card">
-          <h4><span style="font-size:1.2rem">🧵</span> Replacement Parts</h4>
-          <div class="control-settings" style="margin-top:.25rem">
-            <div class="setting-row">
-              <span class="setting-desc">Bobbins (Sears stock)</span>
-              <span class="setting-key" style="background:var(--ink);color:white">#6870</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Bobbins (parts no.)</span>
-              <span class="setting-key" style="background:var(--ink);color:white">102869107</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Light bulb</span>
-              <span class="setting-key" style="background:var(--ink);color:white">15W</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Foot controller</span>
-              <span class="setting-key" style="background:var(--ink);color:white">YC-482J-1</span>
-            </div>
-          </div>
-          <p style="font-size:.82rem;color:var(--ink-muted);margin-top:.75rem">Only use bobbins purchased through authorized Sears parts channels. Third-party bobbins may cause tension issues.</p>
-        </div>
-
-        <div class="maint-card">
-          <h4><span style="font-size:1.2rem">🪡</span> Needle Guide</h4>
-          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:.75rem">Always insert needle with flat side to the rear. Push all the way up before tightening the clamp screw.</p>
-          <div class="control-settings">
-            <div class="setting-row">
-              <span class="setting-desc">Check for bent needle</span>
-              <span class="setting-key" style="background:var(--blue);color:white">Flat on glass</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Light fabric (lawn, voile)</span>
-              <span class="setting-key" style="background:var(--ink);color:white">Sz 9–11</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Medium (cotton, linen)</span>
-              <span class="setting-key" style="background:var(--ink);color:white">Sz 11–14</span>
-            </div>
-            <div class="setting-row">
-              <span class="setting-desc">Heavy (denim, canvas)</span>
-              <span class="setting-key" style="background:var(--ink);color:white">Sz 16–18</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ═══ TROUBLESHOOTING ════════════════════════════════════════ -->
-    <section class="section" id="troubleshoot">
-      <div class="section-header">
-        <div class="section-eyebrow" style="color:var(--red)">Help</div>
-        <h1 class="section-title">Troubleshooting</h1>
-        <p class="section-desc">Click any problem to see the most likely causes and fixes.</p>
-      </div>
-
-      <div class="trouble-list" id="troubleList"></div>
-    </section>
-
-    <footer class="page-footer">
-      <p>Singer 384 · Model 18028300 / 18024000 · Reference compiled from official owner's manual.</p>
-      <p style="margin-top:.35rem">For repairs: 1-877-SEWING-U (1-877-739-4648) Mon–Fri 8am–4:30pm CST</p>
-    </footer>
-
-  </main>
+<footer class="page-footer">
+  <p>Singer 384 &middot; Model 18028300 / 18024000 &middot; Reference compiled from the official owner's manual.</p>
+  <p style="margin-top:.3rem">Repairs: 1-877-SEWING-U (1-877-739-4648) &middot; Mon&ndash;Fri 8am&ndash;4:30pm CST</p>
+</footer>
+</main>
 </div>
 
 <script>
-/* ═══════════════════════════════════════════════════════════════
-   DATA
-═══════════════════════════════════════════════════════════════ */
+const CC={blue:{bg:'#EFF6FF',fg:'#1D4ED8'},teal:{bg:'#F0FDFA',fg:'#0F766E'},purple:{bg:'#F5F3FF',fg:'#6D28D9'},amber:{bg:'#FFFBEB',fg:'#B45309'},red:{bg:'#F9E8EC',fg:'#C41E3A'}};
+const CN={blue:'Utility',teal:'Stretch',purple:'Decorative',amber:'Additional',red:'Buttonhole'};
 
-const FEET = [
-  {
-    letter: 'A', name: 'Zigzag Foot', subtitle: 'General purpose — included',
-    color: '#1D4ED8', bg: '#EFF6FF',
-    uses: ['Straight stitch', 'Zigzag', 'Overcasting', 'Overedge', 'Topstitching',
-           'Quilting', 'Darning', 'Serging', 'Stretch stitches', 'Decorative stitches',
-           'Lace work', 'Multiple zigzag', 'Box stitch', 'Fagoting', 'Smocking',
-           'Button sewing']
-  },
-  {
-    letter: 'B', name: 'Buttonhole Foot', subtitle: 'Manual buttonholes — optional',
-    color: '#C41E3A', bg: '#F9E8EC',
-    uses: ['Manual buttonhole (buttons > 2.5 cm)']
-  },
-  {
-    letter: 'C', name: 'Overedge Foot', subtitle: 'Edge finishing — included',
-    color: '#0F766E', bg: '#F0FDFA',
-    uses: ['Overcasting', 'Overedge stitch', 'Serging'],
-    warning: 'Width must be 5.0–6.5 to avoid needle breakage'
-  },
-  {
-    letter: 'E', name: 'Zipper Foot', subtitle: 'Zipper insertion — optional',
-    color: '#B45309', bg: '#FFFBEB',
-    uses: ['Zipper insertion', 'Piping / cording']
-  },
-  {
-    letter: 'F', name: 'Satin Stitch Foot', subtitle: 'Appliqué & embellishment — included',
-    color: '#7C3AED', bg: '#F5F3FF',
-    uses: ['Satin stitch', 'Monogramming', 'Appliqué', 'Darning',
-           'Rick-rack stretch', 'Shell stitch', 'Smocking',
-           'Decorative stretch patterns', 'Decorative stitch patterns']
-  },
-  {
-    letter: 'G', name: 'Blind Hem Foot', subtitle: 'Invisible hemming — included',
-    color: '#C41E3A', bg: '#F9E8EC',
-    uses: ['Blind hem stitch'],
-    note: 'Has a sliding guide screw for precise needle placement on the fold.'
-  },
-  {
-    letter: 'H', name: 'Straight Stitch Foot', subtitle: 'Straight stitch only — optional',
-    color: '#1D4ED8', bg: '#EFF6FF',
-    uses: ['Straight stitch', 'Topstitching', 'Quilting'],
-    warning: 'Width must be set to 0 — needle will break if width is not 0'
-  },
-  {
-    letter: 'R', name: 'Auto Buttonhole Foot', subtitle: 'One-step buttonholes — included',
-    color: '#C41E3A', bg: '#F9E8EC',
-    uses: ['Automatic buttonhole (buttons up to 2.5 cm)'],
-    note: 'Button sets the buttonhole length automatically.'
-  },
+const FEET=[
+  {L:'A',name:'Zigzag Foot',sub:'General purpose &mdash; included',color:'#1D4ED8',bg:'#EFF6FF',desc:'All-purpose foot with a wide slot accommodating full needle swing. Use for straight stitch, zigzag, most utility, and many decorative stitches.',uses:['Straight stitch','Topstitching','Quilting','Darning','Basic zigzag','Overcasting','Overedge','Straight stretch','Rick-rack stretch','Overcast stretch','Serging','Elastic stretch','Stretch patching','Lace work','Multiple zigzag','Box stitch','Fagoting','Two-point shell','Smocking','Button sewing','Decorative stitches'],warn:''},
+  {L:'B',name:'Buttonhole Foot',sub:'Manual buttonholes &mdash; optional (order separately)',color:'#C41E3A',bg:'#F9E8EC',desc:'Required for manually-sewn buttonholes when the button exceeds 2.5 cm (1") in diameter &mdash; the maximum size for the automatic Foot R. Has a channel underneath for marking stitch length.',uses:['Manual buttonhole (buttons &gt; 2.5 cm)'],warn:''},
+  {L:'C',name:'Overedge Foot',sub:'Edge finishing &mdash; included',color:'#0F766E',bg:'#F0FDFA',desc:'Built for stitching and overcasting raw edges. A small brush and wire guide hold the edge in place and prevent puckering &mdash; especially useful on knit fabrics.',uses:['Overcasting','Overedge stitch','Serging'],warn:'Width MUST be 5.0&ndash;6.5 whenever Foot C is attached. A narrower setting causes the needle to strike the foot and break.'},
+  {L:'E',name:'Zipper Foot',sub:'Zipper insertion &mdash; optional',color:'#B45309',bg:'#FFFBEB',desc:'Narrow foot that positions the needle close to the zipper coil. Can be set to left or right of needle for different insertion methods.',uses:['Invisible zipper insertion','Centered zipper','Lapped zipper','Piping and cording'],warn:''},
+  {L:'F',name:'Satin Stitch Foot',sub:'Applique and embellishment &mdash; included',color:'#6D28D9',bg:'#F5F3FF',desc:'Wide smooth groove on the underside lets dense satin stitches pass through without stacking. Use for any stitch where thread builds up close together.',uses:['Satin stitch','Monogramming','Applique outlines','Rick-rack stretch','Shell stitch','Smocking','Decorative stretch patterns','Decorative stitch patterns'],warn:''},
+  {L:'G',name:'Blind Hem Foot',sub:'Invisible hemming &mdash; included',color:'#C41E3A',bg:'#F9E8EC',desc:'Guide screw on top controls exactly how far the needle pierces the fabric fold. Adjust until the needle barely catches the fold &mdash; stitches should be invisible from the right side.',uses:['Blind hem stitch'],warn:''},
+  {L:'H',name:'Straight Stitch Foot',sub:'Precision straight stitch only &mdash; optional',color:'#1D4ED8',bg:'#EFF6FF',desc:'Very small needle hole provides support directly around the needle, reducing puckering on lightweight and loosely woven fabrics. For straight stitch ONLY.',uses:['Straight stitch (precision)','Topstitching','Quilting'],warn:'Stitch width MUST be set to 0 when Foot H is attached. Any other width will cause the needle to strike the foot and break.'},
+  {L:'R',name:'Automatic Buttonhole Foot',sub:'One-step automatic buttonholes &mdash; included',color:'#C41E3A',bg:'#F9E8EC',desc:'Button in the rear holder automatically sets buttonhole length. The groove on the foot must catch the pin on the foot holder when lowering &mdash; this engages the sensing mechanism. Handles buttons up to 2.5 cm (1").',uses:['Automatic buttonhole (buttons up to 2.5 cm / 1")'],warn:''},
 ];
 
-const UTILITY_STITCHES = [
-  {
-    name: 'Straight Stitch',
-    sel: '6 – 8', w: '6.5', l: '1.5 – 4', t: '2 – 6',
-    feet: ['A', 'H'],
-    desc: 'General seaming, topstitching, quilting.',
-    theme: 'blue'
-  },
-  {
-    name: 'Topstitching',
-    sel: '6 – 8', w: '6.5', l: '1.5 – 4', t: '2 – 6',
-    feet: ['A', 'H'],
-    desc: 'Emphasizes garment lines; keeps seams and edges flat.',
-    theme: 'blue'
-  },
-  {
-    name: 'Quilting',
-    sel: '6 – 8', w: '6.5', l: '1.5 – 4', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Use quilter attachment to keep stitching lines parallel.',
-    theme: 'blue'
-  },
-  {
-    name: 'Basic Zigzag',
-    sel: '5', w: '1 – 6.5', l: '0.5 – 4', t: '3 – 5',
-    feet: ['A'],
-    desc: 'Versatile stitch for hemming, overcasting, mending, appliqué.',
-    theme: 'blue'
-  },
-  {
-    name: 'Overcasting',
-    sel: '5', w: '5 – 6.5', l: '1 – 2', t: '3 – 8',
-    feet: ['A', 'C'],
-    desc: 'Finishes raw edges on wovens. Start 0.3 cm from edge with foot A.',
-    theme: 'blue',
-    note: 'Foot C: width must be 5–6.5'
-  },
-  {
-    name: 'Overedge Stitch',
-    sel: '1', w: '3 – 6.5', l: '1 – 3', t: '3 – 8',
-    feet: ['A', 'C'],
-    desc: 'Seam finish to prevent fraying. Wrap-style stitch over the raw edge.',
-    theme: 'blue',
-    note: 'Foot C: width must be 5–6.5'
-  },
-  {
-    name: 'Darning',
-    sel: '6 – 8', w: '6.5', l: 'Any', t: '2 – 6',
-    feet: ['A', 'F'],
-    desc: 'Mend holes and worn areas. Use embroidery hoop. Feed dogs must be dropped.',
-    theme: 'blue',
-    note: 'Pressure lever: 0 · Feed dogs: dropped'
-  },
-];
-
-const STRETCH_STITCHES = [
-  {
-    name: 'Straight Stretch',
-    sel: '6 – 8', w: '6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Strong, durable stitch where both elasticity and strength are needed.',
-    theme: 'teal'
-  },
-  {
-    name: 'Rick-rack Stretch',
-    sel: '5', w: '2 – 6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A', 'F'],
-    desc: 'Use on stretch fabrics as a decorative topstitch or in place of zigzag.',
-    theme: 'teal'
-  },
-  {
-    name: 'Overcast Stretch',
-    sel: '9', w: '3 – 6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Sews a seam with built-in overcast finish. For swimwear, ski pants, stretch garments.',
-    theme: 'teal'
-  },
-  {
-    name: 'Serging',
-    sel: '10', w: '3 – 6.5', l: 'S.S.', t: '3 – 6',
-    feet: ['A', 'C'],
-    desc: 'Ideal for 0.6 cm seams on knits or narrow seams on medium–heavy wovens. Spandex swimwear.',
-    theme: 'teal',
-    note: 'Foot C: width must be 5–6.5'
-  },
-  {
-    name: 'Elastic Stretch',
-    sel: '3', w: '3 – 6.5', l: 'S.S.', t: '3 – 6',
-    feet: ['A'],
-    desc: 'Attach elastic to garments. Divide elastic into quarters; match to seams.',
-    theme: 'teal'
-  },
-  {
-    name: 'Stretch Patching',
-    sel: '11', w: '5 – 6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Patch worn elbows or knees; patchwork quilting.',
-    theme: 'teal'
-  },
-  {
-    name: 'Herringbone Stretch',
-    sel: '2', w: '3 – 6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Hemming stitch for blankets, tablecloths, and draperies. Sew 1.0 cm from edge; trim.',
-    theme: 'teal'
-  },
-];
-
-const DECORATIVE_STITCHES = [
-  {
-    name: 'Blind Hem Stitch',
-    sel: '9', w: '3 – 5', l: '1 – 3', t: '2 – 6',
-    feet: ['G'],
-    desc: 'Nearly invisible hem. Use same color thread as fabric. Overcast heavy fabrics first.',
-    theme: 'purple'
-  },
-  {
-    name: 'Lace Work',
-    sel: '9', w: '2 – 3', l: '1', t: '1 – 4',
-    feet: ['A'],
-    desc: 'Attach lace to fabric edges using the blind hem stitch. Fold raw edge 1.5 cm; lace underneath.',
-    theme: 'purple'
-  },
-  {
-    name: 'Multiple Zigzag',
-    sel: '4', w: '5 – 6.5', l: '0.5 – 1', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Finish seam allowances on synthetics; mend and darn tears. Won\'t pucker like regular zigzag.',
-    theme: 'purple'
-  },
-  {
-    name: 'Shell Stitch',
-    sel: '10', w: '3 – 6.5', l: '2 – 3', t: '4 – 9',
-    feet: ['F'],
-    desc: 'Shelled/scalloped edge on lightweight fabric (tricot). Fold fabric on bias and stitch on the fold.',
-    theme: 'purple'
-  },
-  {
-    name: 'Box Stitch',
-    sel: '3', w: '3 – 6.5', l: '0.5 – 2', t: '3 – 8',
-    feet: ['A'],
-    desc: 'Join overlapping raw edges of heavy-weight interlining.',
-    theme: 'purple'
-  },
-  {
-    name: 'Fagoting Stitch',
-    sel: '11', w: '5 – 6.5', l: '0.5 – 2', t: '3 – 8',
-    feet: ['A'],
-    desc: 'Join two fabric edges with an open decorative gap. Pin edges to paper 0.3 cm apart.',
-    theme: 'purple'
-  },
-  {
-    name: 'Two-point Shell',
-    sel: '2', w: '3 – 6.5', l: '1 – 3', t: '3 – 8',
-    feet: ['A'],
-    desc: 'Often used as a single overlock stitch for light fabrics.',
-    theme: 'purple'
-  },
-  {
-    name: 'Two-point Box',
-    sel: '12', w: '3 – 6.5', l: '1 – 2', t: '3 – 8',
-    feet: ['A'],
-    desc: 'Useful for joining elastic fabrics.',
-    theme: 'purple'
-  },
-  {
-    name: 'Smocking',
-    sel: '4', w: '3 – 6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A', 'F'],
-    desc: 'Decorative gathered effect for children\'s clothes and women\'s blouses. Loosen tension for easier gathering.',
-    theme: 'purple'
-  },
-  {
-    name: 'Decorative Stretch',
-    sel: '1, 12 – 16', w: '3 – 6.5', l: 'S.S.', t: '2 – 6',
-    feet: ['A', 'F'],
-    desc: 'Creative embellishment patterns with stretch capability. Great for children\'s clothes and curtains.',
-    theme: 'purple'
-  },
-  {
-    name: 'Decorative Stitch',
-    sel: '13 – 16', w: '3 – 6.5', l: 'BH zone', t: '3 – 8',
-    feet: ['A', 'F'],
-    desc: 'Fixed decorative patterns. For delicate fabrics, use tear-away backing.',
-    theme: 'purple'
-  },
-];
-
-const ADDITIONAL_STITCHES = [
-  {
-    name: 'Satin Stitch',
-    sel: '5', w: '2 – 6.5', l: '0.5 – 1', t: '3 – 8',
-    feet: ['F'],
-    desc: 'Dense coverage stitch. Decorate edges of blankets, linens, napkins. Test on scrap — may pucker lightweight fabric.',
-    theme: 'amber',
-    note: 'Pressure lever: 1–2'
-  },
-  {
-    name: 'Monogramming',
-    sel: '5', w: '3 – 6.5', l: '0.5 – 1', t: '1 – 4',
-    feet: ['F'],
-    desc: 'Draw letters with tailor\'s chalk. Attach stabilizer to wrong side. Adjust width for each stroke.',
-    theme: 'amber',
-    note: 'Pressure lever: 1–2'
-  },
-  {
-    name: 'Appliqué',
-    sel: '5', w: '2 – 6.5', l: '0.5 – 1', t: '2 – 6',
-    feet: ['F'],
-    desc: 'Baste or fuse appliqué pieces to fabric. Stitch around the shape so needle falls along the raw edge.',
-    theme: 'amber',
-    note: 'Pressure lever: 2'
-  },
-  {
-    name: 'Button Sewing',
-    sel: '5', w: '2 – 6.5', l: 'Any', t: '2 – 6',
-    feet: ['A'],
-    desc: 'Drop feed dogs. Align button holes with horizontal slot on foot. Set width to match hole spacing. Sew ~10 stitches.',
-    theme: 'amber',
-    note: 'Feed dogs: dropped'
-  },
-  {
-    name: 'Embroidery',
-    sel: '5 – 8', w: '1 – 6.5', l: 'Any', t: '2 – 6',
-    feet: [],
-    desc: 'Remove foot holder entirely. Drop feed dogs. Use embroidery hoop. Guide fabric by hand at medium speed.',
-    theme: 'amber',
-    note: 'Feed dogs: dropped · No presser foot'
-  },
-];
-
-const BUTTONHOLE_STITCHES = [
-  {
-    name: 'Automatic Buttonhole',
-    sel: 'D (BH)', w: '3 – 6.5', l: 'BH zone', t: '2 – 6',
-    feet: ['R'],
-    desc: 'One-step buttonhole. Button in rear holder sets the length automatically. Buttons up to 2.5 cm (1").',
-    theme: 'red'
-  },
-  {
-    name: 'Manual Buttonhole',
-    sel: 'D (BH)', w: '3 – 6.5', l: 'BH zone', t: '2 – 6',
-    feet: ['B'],
-    desc: 'For buttons larger than 2.5 cm. Sew front bartack and left row, click lever toward you, then sew back bartack and right row.',
-    theme: 'red',
-    note: 'Foot B is optional — order separately'
-  },
-];
-
-const TROUBLE_DATA = [
-  {
-    symptom: '🧵 Needle thread breaks',
-    icon: '🧵',
-    causes: [
-      'Thread not threaded correctly — rethread following the machine diagram',
-      'Needle thread tension is too tight — lower the number on the tension dial',
-      'Needle is bent or blunt — replace the needle',
-      'Needle incorrectly inserted — flat side must face rear, push up fully',
-      'Threads not drawn to the rear before starting — pull both threads 10–15 cm back under the foot',
-      'Thread is too heavy or too fine for the needle being used',
-    ]
-  },
-  {
-    symptom: '🪡 Bobbin thread breaks',
-    causes: [
-      'Bobbin not threaded correctly in the bobbin holder — remove and rethread',
-      'Lint has collected in the bobbin holder — clean the area',
-      'Bobbin is damaged and doesn\'t turn smoothly — replace the bobbin',
-    ]
-  },
-  {
-    symptom: '💥 Needle breaks',
-    causes: [
-      'Needle incorrectly inserted — flat side to rear, pushed all the way up',
-      'Needle is bent or blunt — replace it',
-      'Needle clamp screw is loose — tighten firmly',
-      'Needle thread tension is too tight',
-      'Fabric was pulled while stitching — let feed dogs move the fabric',
-      'Needle is too fine for the fabric being sewn',
-    ]
-  },
-  {
-    symptom: '⏭️ Skipped stitches',
-    causes: [
-      'Needle incorrectly inserted',
-      'Needle is bent or blunt — replace it',
-      'Needle and/or thread are not suitable for the fabric — check needle/thread chart',
-      'Needle thread not threaded properly',
-      'Wrong needle type for the stitch being used',
-    ]
-  },
-  {
-    symptom: '〰️ Seam puckering',
-    causes: [
-      'Needle thread tension is too tight — lower the number',
-      'Needle thread not threaded properly',
-      'Needle is too heavy for the fabric — use a finer needle',
-      'Stitch length is too long for the fabric',
-    ]
-  },
-  {
-    symptom: '🛑 Fabric not feeding smoothly',
-    causes: [
-      'Stitches are too fine — increase stitch length',
-      'Feed dogs not raised after darning — push lever and turn handwheel',
-      'Feed dogs packed with lint — clean the shuttle race and feed dogs',
-    ]
-  },
-  {
-    symptom: '❌ Machine does not run',
-    causes: [
-      'Machine is not plugged in — check power cable and foot controller connection',
-      'A thread is caught in the shuttle race — remove bobbin holder, clear the jam',
-      'The push-clutch is disengaged (handwheel was pulled out for bobbin winding) — push handwheel back in',
-    ]
-  },
-  {
-    symptom: '📢 Noisy operation',
-    causes: [
-      'Thread caught in the hook race — remove bobbin holder and clear',
-      'Lint has built up in the shuttle or shuttle race — clean the bobbin area',
-    ]
-  },
-  {
-    symptom: '🔀 Stitch patterns distorted',
-    causes: [
-      'Stretch stitch balance is off — adjust feed balancing dial. Turn toward "−" if patterns are stretched out; "+" if compressed.',
-    ]
-  },
-];
-
-/* ═══════════════════════════════════════════════════════════════
-   BUILD TABLE
-═══════════════════════════════════════════════════════════════ */
-
-const CAT_COLORS = {
-  blue:   { bg: '#EFF6FF', fg: '#1D4ED8' },
-  teal:   { bg: '#F0FDFA', fg: '#0F766E' },
-  purple: { bg: '#F5F3FF', fg: '#6D28D9' },
-  amber:  { bg: '#FFFBEB', fg: '#B45309' },
-  red:    { bg: '#F9E8EC', fg: '#C41E3A' },
+const STITCHES={
+utility:[
+  {name:'Straight Stitch',sel:'6&ndash;8',w:'6.5',l:'1.5&ndash;4',t:'2&ndash;6',feet:['A','H'],theme:'blue',tag:'The foundation stitch for all construction sewing on woven fabrics.',best:['Garment seaming','Topstitching','Quilting','Stay-stitching','Gathering','Basting'],fab:['Cotton','Linen','Denim','Silk','Wool','Most wovens'],steps:['Set selector 6&ndash;8. Width locks at 6.5 for a pure straight stitch.','Use seam guide lines on the needle plate &mdash; 1.6 cm (5/8") is the standard garment seam allowance.','Lower needle to start. Lower presser foot and pull both threads 10&ndash;15 cm toward the rear.','Sew at a steady pace. Let the feed dogs move the fabric &mdash; never pull or push.','Lock seam ends: press the reverse control and sew 3&ndash;4 backstitches.'],tips:['For gathering: sew two parallel rows at length 3.5&ndash;4 without backstitching. Pull bobbin threads to gather.','Stay-stitch curved edges (single row) before construction to prevent stretch.','With Foot H: set width to exactly 0 &mdash; any other setting breaks the needle.','Longer stitch (3&ndash;3.5) for topstitching; shorter (2&ndash;2.5) for fine fabrics.']},
+  {name:'Basic Zigzag',sel:'5',w:'1&ndash;6.5',l:'0.5&ndash;4',t:'3&ndash;5',feet:['A'],theme:'blue',tag:'The most versatile stitch &mdash; seaming, finishing, mending, and decoration in one.',best:['Seam finishing','Sewing knit/stretch fabrics','Button sewing','Applique outlines','Mending tears','Decorative edges'],fab:['All fabrics','Especially effective on stretch and knit'],steps:['Set selector to 5. Adjust width and length to purpose.','Seam finishing: width 3&ndash;5, length 2&ndash;3. Sew over the raw edge.','Knit seams: width 2&ndash;3, length 1.5&ndash;2. Allows seam to stretch.','Applique outlines: width 2&ndash;3, length 0.5&ndash;1 (dense). Follow the edge.','Mending: position tear so stitch catches both sides.'],tips:['Wider width + shorter length = more coverage and better fray protection.','Width 1 + very short length creates a near-satin stitch for decorative outlining.','For zigzag tension: bobbin thread should not show on the top side.']},
+  {name:'Overcasting',sel:'5',w:'5&ndash;6.5',l:'1&ndash;2',t:'3&ndash;8',feet:['A','C'],theme:'blue',tag:'Wrap-stitch the raw edge to prevent fraying on woven fabrics.',best:['Raw edge finishing','Garment seam allowances','Pre-finishing cut edges','Preventing unraveling'],fab:['Cotton','Linen','Denim','Wool','Most wovens (not ideal for knits)'],steps:['Set selector 5, width 5.0&ndash;6.5, length 1&ndash;2.','With Foot A: position so leftmost needle position is 0.3 cm (1/8") from raw edge.','With Foot C: align fabric edge with inner side of brush holder seam guide.','Sew steadily, allowing the stitch to wrap over and encase the raw edge.'],tips:['Pre-wash cotton before finishing &mdash; fabric shrinks and will pucker the stitch if washed after.','If fabric tunnels/curls: reduce tension by 1 step; reduce pressure lever by 1 step.','Width must be 5.0&ndash;6.5 when using Foot C.','Start 1&ndash;2 cm in from the corner to prevent the stitch pulling off.'],note:'Foot C: width must be 5&ndash;6.5'},
+  {name:'Overedge Stitch',sel:'1',w:'3&ndash;6.5',l:'1&ndash;3',t:'3&ndash;8',feet:['A','C'],theme:'blue',tag:'Structured edge finish that wraps and locks the raw edge in a single pass.',best:['Raw edge finishing on lightweight fabrics','Fray-prone wovens','Single-layer serger alternative','Hems on sheers'],fab:['Cotton lawn','Silk','Chiffon','Satin','Organza'],steps:['Set selector 1, width 3&ndash;6.5, length 1&ndash;3.','With Foot A: 0.3 cm (1/8") from raw edge &mdash; right tip just clears the edge.','With Foot C: align edge with brush holder guide.'],tips:['Shorter length (1&ndash;1.5) for tightly woven fraying fabrics; longer (2&ndash;3) for loose weaves.','Lighter than overcasting &mdash; better when seam allowances will be pressed open.','Width must be 5.0&ndash;6.5 if using Foot C.'],note:'Foot C: width must be 5&ndash;6.5'},
+  {name:'Topstitching',sel:'6&ndash;8',w:'6.5',l:'2&ndash;4',t:'2&ndash;6',feet:['A','H'],theme:'blue',tag:'Visible stitching that emphasizes seam lines and keeps edges crisp and flat.',best:['Collar and cuff edges','Pocket edges','Lapel detail lines','Keeping seams flat','Jeans and outerwear'],fab:['Denim','Canvas','Cotton','Linen','Quilting cotton','Medium-to-heavy wovens'],steps:['Set selector 6&ndash;8, width 6.5. Use a longer length (2.5&ndash;4) than for seaming.','Press seams flat before topstitching.','Keep fabric edge aligned with right edge of Foot A for a consistent ~1.0 cm line.','For parallel rows, use the quilter attachment or needle plate seam guides.'],tips:['Use topstitching thread for a bold finish &mdash; increase tension slightly if it buries into fabric.','Sew in the same direction as the original seam to avoid distortion.','Edge-stitching (very close to a seam, ~2mm) = same stitch at width 0 with Foot H.']},
+  {name:'Quilting',sel:'6&ndash;8',w:'6.5',l:'2&ndash;3.5',t:'2&ndash;6',feet:['A'],theme:'blue',tag:'Join quilt layers with straight, evenly-spaced stitch lines.',best:['Quilts and bedding','Padded bags','Stitching through batting','Channel quilting on jackets'],fab:['Quilting cotton','Batting','Muslin','Cotton blends','Flannel'],steps:['Loosen the quilter bar screw. Slide bar to desired row spacing. Tighten.','Baste or pin all quilt layers together.','Start at the quilt center and work outward to prevent puckering.','For subsequent rows, run the quilter bar along the previous stitching line.'],tips:['Walking foot is strongly recommended &mdash; it feeds all layers at the same rate.','Increase needle size (16) and use strong thread for thick batting.']},
+  {name:'Darning',sel:'6&ndash;8',w:'6.5',l:'Any',t:'2&ndash;6',feet:['A','F'],theme:'blue',tag:'Free-motion mending to fill holes and cover worn areas.',best:['Repairing holes','Mending worn fabric','Reinforcing stress points','Visible mending projects'],fab:['All fabrics','Cotton, denim, and knits especially'],steps:['Drop feed dogs (lever under free arm). Set pressure lever to 0.','Place fabric in embroidery hoop with hole centered.','Lower presser foot. Sew slowly in tight rows back and forth across the hole.','Turn hoop 90 degrees and sew a second layer over the first.','When done, raise feed dogs and return pressure lever to 3.'],tips:['Place matching fabric underneath a badly damaged hole for reinforcement.','Matching thread = invisible repair. Contrasting thread = visible mending aesthetic.','Move hoop slowly and steadily &mdash; stitch density depends on hoop speed vs. machine speed.'],note:'Pressure lever: 0 &bull; Feed dogs: dropped'},
+],
+stretch:[
+  {name:'Straight Stretch',sel:'6&ndash;8',w:'6.5',l:'S.S.',t:'2&ndash;6',feet:['A'],theme:'teal',tag:'A triple straight stitch that stretches with the fabric &mdash; the strongest knit seam on the machine.',best:['Knit seams requiring strength','Athletic and activewear','Waistbands','Children\'s clothing'],fab:['Jersey','Interlock knit','Ponte','Fleece','Ribbing'],steps:['Set selector 6&ndash;8, width 6.5, length dial to S.S. position.','Use a ballpoint or stretch needle to prevent skipped stitches on knits.','Sew at steady pace without stretching the fabric as it feeds.'],tips:['No backstitch needed &mdash; the stitch is very difficult to remove. Extra stitches at the end are sufficient.','Stretch finished seam lightly to confirm it has elasticity &mdash; if thread pops, tension was too tight.','This stitch is nearly impossible to unpick &mdash; test on a scrap before committing.']},
+  {name:'Rick-rack Stretch',sel:'5',w:'2&ndash;6.5',l:'S.S.',t:'2&ndash;6',feet:['A','F'],theme:'teal',tag:'Decorative zigzag with built-in stretch &mdash; use on knits and as a decorative topstitch.',best:['Knit seam finishing','Decorative topstitching on stretch garments','Elastic casings','Children\'s clothing embellishment'],fab:['Jersey','Interlock','Spandex blends','Ponte','Cotton knit'],steps:['Set selector 5, width 2&ndash;6.5, length S.S.','For decorative topstitching: sew on right side with matching or contrasting thread.','For seam finishing: sew over the raw edge of a knit seam allowance.'],tips:['Wider stitch = more visible rick-rack pattern.','Great serger substitute for visible knit seams.','Use Foot F for smoother results on very fine knits.']},
+  {name:'Overcast Stretch',sel:'9',w:'3&ndash;6.5',l:'S.S.',t:'2&ndash;6',feet:['A'],theme:'teal',tag:'Seams and overcasts in a single pass &mdash; designed for swimwear and stretch garments.',best:['Swimwear construction','Ski pants','Athletic wear','Stretch garments that ravel'],fab:['Spandex','Lycra','Swimwear fabric','Stretch knit','Nylon knit'],steps:['Set selector 9, width 3&ndash;6.5, length S.S.','Place raw edges to left of needle &mdash; needle pierces fabric close to outside edge.','Option: sew with 1.6 cm seam allowance then trim close to stitching.'],tips:['Use a stretch needle to prevent skipped stitches on spandex.','Woolly nylon in the bobbin gives maximum stretch and softness against skin for swimwear.']},
+  {name:'Serging',sel:'10',w:'3&ndash;6.5',l:'S.S.',t:'3&ndash;6',feet:['A','C'],theme:'teal',tag:'The closest thing to a serger on a standard machine &mdash; sews a narrow seam over the raw edge.',best:['Narrow seams on knits','Spandex swimwear','Medium-heavy woven seams needing narrow finish'],fab:['Knits','Spandex','Swimwear','Fleece','Medium-heavy wovens'],steps:['Set selector 10, width 3&ndash;6.5, length S.S.','Place fabric so stitches are made over the raw edge.','For 0.6 cm (1/4") seam: align raw edge with right edge of presser foot.'],tips:['Width must be 5.0&ndash;6.5 if using Foot C.','Most serger-like result available on this machine.'],note:'Foot C: width must be 5&ndash;6.5'},
+  {name:'Elastic Stretch',sel:'3',w:'3&ndash;6.5',l:'S.S.',t:'3&ndash;6',feet:['A'],theme:'teal',tag:'Sew elastic directly to garment edges without a casing.',best:['Waistband elastic attachment','Sleeve cuff elastic','Lingerie elastic','Sportswear waistbands','Leg openings on underwear'],fab:['All garment fabrics at elastic attachment points'],steps:['Mark elastic into quarters. Pin to center front, center back, and side seams.','Set selector 3, width 3&ndash;6.5, length S.S.','Sew slowly, gently stretching the elastic to match the fabric between pins.'],tips:['Stretch the elastic evenly between pins &mdash; inconsistent stretching creates uneven gathering.','Use wider width for heavier or wider elastic.','Sew 2&ndash;3 rows for high-use sportswear waistbands.']},
+  {name:'Stretch Patching',sel:'11',w:'5&ndash;6.5',l:'S.S.',t:'2&ndash;6',feet:['A'],theme:'teal',tag:'Reinforce and mend worn stretch fabric areas with a dense, flexible stitch.',best:['Patching worn knees and elbows on stretch garments','Patchwork on knit fabric','Reinforcing high-stress areas'],fab:['Knits','Stretch denim','Fleece','Jersey','Athletic fabric'],steps:['Cut patch slightly larger than damaged area.','Pin or baste patch over damage (right or wrong side).','Set selector 11, width 5&ndash;6.5, length S.S.','Sew across patch in rows, then rotate 90 degrees and sew again.','Trim excess patch close to stitching.'],tips:['Contrasting thread on right side = visible mending aesthetic.','Fusible web under the patch holds it while you sew.']},
+  {name:'Herringbone Stretch',sel:'2',w:'3&ndash;6.5',l:'S.S.',t:'2&ndash;6',feet:['A'],theme:'teal',tag:'A hemming stitch that catches the fold with an almost invisible catch from the back.',best:['Hemming blankets and throws','Tablecloth and drapery hems','Hemming knit garments','Hems where front stitch must be invisible'],fab:['Knits','Fleece','Blanket fabrics','Wovens','Lightweight drapery'],steps:['Fold and press hem allowance to wrong side.','Place fabric right side up under foot.','Set selector 2, width 3&ndash;6.5, length S.S.','Sew so rightmost needle position is 1.0 cm from raw edge.','Trim fabric close to stitching &mdash; do not cut the stitches.'],tips:['The stitch catches just a few threads on the right side &mdash; nearly invisible from the front.','Works especially well on fleece and blanket fabrics where a turned hem adds bulk.']},
+],
+decorative:[
+  {name:'Blind Hem Stitch',sel:'9',w:'3&ndash;5',l:'1&ndash;3',t:'2&ndash;6',feet:['G'],theme:'purple',tag:'Create professional, nearly invisible hems on trousers, skirts, and curtains.',best:['Trouser and dress hems','Skirt hems','Lined jacket hems','Curtains','Professional tailored finishes'],fab:['Medium-weight wovens','Cotton','Wool suiting','Linen','Drapery fabric'],steps:['Overcast the raw edge on heavy fabrics that ravel.','Press up hem allowance. Fold hem back on itself, leaving 0.3&ndash;0.7 cm of hem edge extending beyond the fold.','Place fabric under Foot G with the fold running along the guide on the right.','Adjust the guide screw so the needle barely catches the edge of the fold at the leftmost needle position.','Sew slowly &mdash; each stitch sequence makes one small zigzag catch in the fold.'],tips:['Thread must exactly match the fabric &mdash; any mismatch shows.','Reduce stitch width to minimize the visible catch stitch.','Test on folded scrap before hemming the garment.','Press finished hem from wrong side with a press cloth.']},
+  {name:'Lace Work',sel:'9',w:'2&ndash;3',l:'1',t:'1&ndash;4',feet:['A'],theme:'purple',tag:'Attach lace trim invisibly using the blind hem stitch.',best:['Attaching lace to garment edges','Lingerie decoration','Table linen borders','Pillowcase edging'],fab:['Batiste','Voile','Cotton lawn','Fine linen'],steps:['Fold raw edge of fabric at least 1.5 cm (5/8") to wrong side.','Place lace underneath fold, aligning its straight edge with the fabric fold.','Set selector 9 (blind hem), width 2&ndash;3, length 1, tension 1&ndash;4.','Topstitch along the fold &mdash; the zigzag movement catches the lace.','Trim excess fabric on wrong side close to stitching.'],tips:['Use narrow lace (under 2 cm) for easier control.','Thread should match fabric, not lace.','Test tension &mdash; it should lie flat without puckering.']},
+  {name:'Multiple Zigzag',sel:'4',w:'5&ndash;6.5',l:'0.5&ndash;1',t:'2&ndash;6',feet:['A'],theme:'purple',tag:'Three-step zigzag that distributes stress evenly &mdash; won\'t tunnel on synthetics or stretch fabrics.',best:['Seam finishing on synthetics','Mending tears','Flat elastic attachment','Edge finishing on puckering-prone fabrics'],fab:['Synthetics','Knits','Stretch wovens','Tricot','Polyester'],steps:['Set selector 4, width 5&ndash;6.5, length 0.5&ndash;1.','For seam finishing: sew over raw edge, trim close after.','For mending: position tear so stitch bridges both sides.','For flat elastic: sew directly over elastic.'],tips:['Three-point stitch prevents tunneling on slippery fabrics better than regular zigzag.','At very short length with max width: creates a dense decorative band.']},
+  {name:'Shell Stitch',sel:'10',w:'3&ndash;6.5',l:'2&ndash;3',t:'4&ndash;9',feet:['F'],theme:'purple',tag:'Create a delicate scalloped edge on bias-cut lightweight fabric.',best:['Decorative edges on lingerie','Bias-cut trim','Hemming tricot','Scarves','Handkerchiefs'],fab:['Tricot knit','Lightweight jersey','Silk-like wovens','Lightweight chiffon'],steps:['Attach Foot F. Set selector 10, width 3&ndash;6.5, length 2&ndash;3.','Fold fabric on the bias. Place fold under Foot F.','Adjust tension higher (toward 9) until the zigzag movement pulls the fold into a defined shell/scallop.'],tips:['Test tension on folded bias scrap &mdash; shell effect deepens as tension increases.','On knit fabrics the stitch works in any direction, not just bias.']},
+  {name:'Box Stitch',sel:'3',w:'3&ndash;6.5',l:'0.5&ndash;2',t:'3&ndash;8',feet:['A'],theme:'purple',tag:'Join overlapping interlining edges with a flat, strong stitch that adds no bulk.',best:['Joining interlining without a raised seam','Flat seaming of batting','Patchwork with thick fabrics'],fab:['Heavy interlining','Batting','Canvas','Craft foam-backed fabric'],steps:['Overlap raw edges of two interlining pieces.','Set selector 3, width 3&ndash;6.5, length 0.5&ndash;2.','Sew along overlapped section &mdash; creates a flat, secure join.'],tips:['Wider width + shorter length for heavier materials.']},
+  {name:'Fagoting Stitch',sel:'11',w:'5&ndash;6.5',l:'0.5&ndash;2',t:'3&ndash;8',feet:['A'],theme:'purple',tag:'Join two fabric pieces with a decorative open-work gap between them &mdash; a classic heirloom technique.',best:['Heirloom sewing','Joining lace insertion strips','Decorative seaming on blouses','Open-work design elements'],fab:['Batiste','Cotton lawn','Linen','Fine silk'],steps:['Fold under each edge 1.3 cm (1/2"). Press crisp.','Pin both folds to tear-away stabilizer, 0.3 cm (1/8") apart.','Set selector 11, width 5&ndash;6.5, length 0.5&ndash;2.','Sew slowly so needle catches each fold on each side of the stitch.','Remove stabilizer after sewing.'],tips:['Precise crisp edges are essential &mdash; waviness shows.','Tear-away stabilizer is much easier to remove than regular paper.']},
+  {name:'Two-point Shell',sel:'2',w:'3&ndash;6.5',l:'1&ndash;3',t:'3&ndash;8',feet:['A'],theme:'purple',tag:'A simplified shell used as a single-thread overlock edge stitch.',best:['Single overlock finishing','Lightweight lingerie edges','Heirloom edge work'],fab:['Lightweight wovens','Tricot','Silk','Fine cotton'],steps:['Set selector 2, width 3&ndash;6.5, length 1&ndash;3.','Similar to shell stitch &mdash; fold fabric and sew along the fold.'],tips:['Better on very fine fabrics where full shell is too pronounced.']},
+  {name:'Two-point Box',sel:'12',w:'3&ndash;6.5',l:'1&ndash;2',t:'3&ndash;8',feet:['A'],theme:'purple',tag:'Join elastic or stretch fabrics with a flat, secure seam.',best:['Stretch fabric panel seams','Bra and underwear construction','Lightweight knit seams'],fab:['Stretch knit','Spandex blends','Lightweight elastic fabric'],steps:['Set selector 12, width 3&ndash;6.5, length 1&ndash;2.','Sew as a regular seam &mdash; stitch creates a secure join that stretches with fabric.'],tips:['Use a stretch needle for spandex and similar.']},
+  {name:'Smocking',sel:'4',w:'3&ndash;6.5',l:'S.S.',t:'2&ndash;6',feet:['A','F'],theme:'purple',tag:'Gather and decorate fabric simultaneously for heirloom and children\'s garments.',best:['Children\'s dresses','Women\'s blouses','Fabric yokes','Heirloom sewing'],fab:['Batiste','Gingham','Challis','Cotton lawn','Voile (cut fabric 3x finished width)'],steps:['Cut fabric 3x wider than finished width.','Sew rows of long straight stitch (length 4) every 1.0 cm &mdash; these are gathering rows only.','Knot threads at one edge. Pull bobbin threads from other edge to gather evenly. Secure.','Switch to selector 4, length S.S., width 3&ndash;6.5. Sew the smocking pattern between gathering rows.','Remove gathering rows by pulling them out.'],tips:['Loosen tension slightly when gathering &mdash; distributes gathers more easily.','Use soft lightweight fabric &mdash; heavy fabric does not gather smoothly.','Pin gathered fabric to a blocking board to distribute gathers evenly before smocking.']},
+  {name:'Decorative Stretch Patterns',sel:'1, 12&ndash;16',w:'3&ndash;6.5',l:'S.S.',t:'2&ndash;6',feet:['A','F'],theme:'purple',tag:'Built-in patterns with stretch built in &mdash; decorate knit garments without losing elasticity.',best:['Embellishing children\'s clothing','Decorating activewear','Curtain borders'],fab:['Knits','Stretch wovens','Lightweight cotton'],steps:['Select pattern 1 or 12&ndash;16. Set length to S.S., width 3&ndash;6.5.','Sew on the right side for visible decoration.','Test on a scrap first.'],tips:['Different patterns at the same settings produce different effects.','Use Foot F for smoother stitching at very short densities.']},
+  {name:'Decorative Stitch Patterns',sel:'13&ndash;16',w:'3&ndash;6.5',l:'BH zone',t:'3&ndash;8',feet:['A','F'],theme:'purple',tag:'Fixed ornamental patterns for embellishment on woven fabric.',best:['Garment embellishment','Quilt decoration','Linen borders','Heirloom details'],fab:['All wovens','Sheers: back with tear-away stabilizer'],steps:['Select 13&ndash;16. Set width 3&ndash;6.5, length in BH zone.','For delicate fabrics: back with tear-away stabilizer.','Sew at moderate, consistent speed.'],tips:['Wider width creates larger, more dramatic patterns.']},
+],
+additional:[
+  {name:'Satin Stitch',sel:'5',w:'2&ndash;6.5',l:'0.5&ndash;1',t:'3&ndash;8',feet:['F'],theme:'amber',tag:'Dense solid zigzag &mdash; the foundation of machine embroidery and applique.',best:['Applique outlines','Decorating linen edges','Monogramming','Outlining embroidery designs'],fab:['All weights','Lightweight fabric may pucker &mdash; test first and use stabilizer'],steps:['Attach Foot F. Set pressure lever to 1&ndash;2.','Set selector 5, width 2&ndash;6.5, length 0.5&ndash;1.','Follow marked design lines at a slow, steady pace.','Slow down on curves for better control.'],tips:['Pucker on lightweight fabric: place tear-away stabilizer underneath.','Reduce tension slightly if thread is pulled to the wrong side.','Use rayon thread for a lustrous finish.'],note:'Pressure lever: 1&ndash;2'},
+  {name:'Monogramming',sel:'5',w:'3&ndash;6.5',l:'0.5&ndash;1',t:'1&ndash;4',feet:['F'],theme:'amber',tag:'Personalize linens, cuffs, and fabric with initials in machine satin stitch.',best:['Towels and bath linens','Shirt cuffs','Pillowcases','Gift items'],fab:['Cotton','Linen','Terry cloth (requires stabilizer top and bottom)'],steps:['Attach tear-away stabilizer to wrong side &mdash; this is required.','Draw letters on right side with tailor\'s chalk or water-soluble marker.','Set pressure 1&ndash;2, selector 5, width 3&ndash;6.5, length 0.5&ndash;1, tension 1&ndash;4.','Follow each letter stroke, adjusting width for thick and thin parts.','Remove stabilizer carefully after sewing.'],tips:['Always use stabilizer &mdash; dense stitches will distort fabric without it.','On terry cloth: also place water-soluble stabilizer on top to prevent stitches sinking into loops. Rinse after sewing.'],note:'Pressure lever: 1&ndash;2'},
+  {name:'Applique',sel:'5',w:'2&ndash;6.5',l:'0.5&ndash;1',t:'2&ndash;6',feet:['F'],theme:'amber',tag:'Attach fabric shapes and finish the edges with a tight satin stitch outline.',best:['Fabric patches and motifs','Children\'s clothing decoration','Quilt blocks','Costume and craft projects'],fab:['Cotton applique on cotton ground','Works on most woven-on-woven combinations'],steps:['Cut applique shape. Use fusible webbing to bond it to base fabric, or baste in place.','Set pressure lever to 2, selector 5, width 2&ndash;6.5, length 0.5&ndash;1.','Position foot so needle falls along the raw edge &mdash; half on applique, half on base fabric.','To pivot at corners: stop with needle down, raise foot, rotate fabric, lower foot, continue.'],tips:['Fusible webbing gives a neater result &mdash; holds applique flat while you stitch.','Practice corners on a scrap first.','Wider stitch (3&ndash;4) gives better fray protection on curves.'],note:'Pressure lever: 2'},
+  {name:'Button Sewing',sel:'5',w:'2&ndash;6.5',l:'Any',t:'2&ndash;6',feet:['A'],theme:'amber',tag:'Machine-sew flat buttons quickly and securely &mdash; no hand sewing required.',best:['Shirt buttons','Coat and jacket buttons','Craft buttons','Any flat 2-hole or 4-hole button'],fab:['All fabrics with flat 2-hole or 4-hole buttons'],steps:['Drop feed dogs (lever under free arm).','Match button holes with horizontal slot in Foot A.','Set stitch width to match hole spacing &mdash; manually turn handwheel to verify before sewing.','Lower foot to hold button. Sew ~10 stitches at slow speed.','Create a shank: place a pin on top of button while sewing. After, wind needle thread around threads under button 2&ndash;3 times and knot on wrong side.','Raise feed dogs after finishing.'],tips:['Always verify needle entry into both holes manually before sewing &mdash; misalignment breaks the needle.','For 4-hole buttons: sew one pair (10 stitches), reposition, sew the second pair.','Use minimum machine speed for best control.'],note:'Feed dogs: dropped'},
+  {name:'Free-Motion Embroidery',sel:'5&ndash;8',w:'1&ndash;6.5',l:'Any',t:'2&ndash;6',feet:[],theme:'amber',tag:'Draw freely with thread in any direction &mdash; free-motion quilting and thread painting.',best:['Free-motion quilting','Thread painting','Custom monogramming','Decorative fills','Art quilt work'],fab:['Quilting cotton','Linen','Denim','Canvas','Any fabric stabilized in a hoop'],steps:['Remove foot holder entirely using thumbscrew.','Drop feed dogs. Set pressure lever to 0.','Stretch fabric in embroidery hoop, right side up.','Draw design on fabric with tailor\'s chalk.','Lower presser foot lifter &mdash; engages tension even without a foot.','Bring up bobbin thread (handwheel one full turn). Pull both threads aside.','Sew at medium speed, guiding the hoop by hand in the direction of your design.'],tips:['Move hoop slowly for dense fill; quickly for lighter open lines.','Keep both hands on the hoop rim at all times &mdash; this is your steering.','Practice writing simple shapes first before attempting complex designs.','Raise feed dogs and reattach foot holder when finished.'],note:'Feed dogs: dropped &bull; No presser foot &bull; Pressure lever: 0'},
+],
+buttonhole:[
+  {name:'Automatic Buttonhole',sel:'D (BH)',w:'3&ndash;6.5',l:'BH zone',t:'2&ndash;6',feet:['R'],theme:'red',tag:'One-step buttonhole sized by placing the button in the foot &mdash; consistent results every time.',best:['Shirt and blouse closures','Dress and skirt closures','Jacket fronts','Any button up to 2.5 cm (1") diameter'],fab:['Most fabrics','Stabilize stretch fabric with interfacing','Stabilize lightweight fabric with tear-away'],steps:['Attach Foot R. Verify the groove catches the pin on the foot holder when lowering.','Place button in the rear holder &mdash; push holder firmly to set length.','Set selector D(BH), width 3&ndash;6.5, tension 2&ndash;6. Length in BH zone.','Pull buttonhole lever all the way down. Draw both threads left under foot.','Lower needle to start mark. Lower foot. Sew slowly &mdash; machine stops automatically when complete.','Pin before each bartack, then cut the opening with a buttonhole cutter or seam ripper.','To sew next buttonhole: turn selector off D(BH) then back to D to reset.'],tips:['Always test on folded scrap of same fabric with same layers.','Use interfacing on stretch fabrics to stabilize the buttonhole area.','Adjust density: turn length control in BH zone (one direction = denser; other = looser).','Button holder maximum = 2.5 cm (1"). Larger buttons require manual buttonhole with Foot B.']},
+  {name:'Manual Buttonhole',sel:'D (BH)',w:'3&ndash;6.5',l:'BH zone',t:'2&ndash;6',feet:['B'],theme:'red',tag:'Four-stage manual buttonhole for buttons larger than 2.5 cm.',best:['Coat and overcoat buttons','Large decorative buttons','Any button over 1" (2.5 cm)'],fab:['Medium and heavy weight','Coating and suiting','Denim'],steps:['Attach Foot B (order separately, part no. 820801016).','Set selector D(BH), width 3&ndash;6.5, tension 2&ndash;6. Length in BH zone.','Pull buttonhole lever all the way down. Lower needle to start.','Stage 1: sew front bartack (several stitches across).','Stage 2: sew left row down the length &mdash; stop.','Click the buttonhole lever toward you.','Stage 3: sew back bartack. Stage 4: sew right row back to start.','Cut opening and reset as with automatic buttonholes.'],tips:['Measure button diameter + thickness for length. Add 3mm ease.','Mark the exact length with chalk before sewing.','Foot B must be ordered separately &mdash; not included with the machine.'],note:'Foot B is optional &mdash; order separately: part no. 820801016'},
+],
 };
 
-const CAT_LABELS = {
-  blue:   'Utility',
-  teal:   'Stretch',
-  purple: 'Decorative',
-  amber:  'Additional',
-  red:    'Buttonhole',
-};
+const FABRIC=[
+  {f:'Chiffon / Organza',w:'Sheer',wBg:'#F5F3FF',wFg:'#6D28D9',n:'Universal',s:'9/65',th:'Fine silk or polyester',l:'1.5&ndash;2',p:'1',notes:'Tissue paper under fabric; use Foot H if available; reduce tension'},
+  {f:'Voile / Batiste / Lawn',w:'Light',wBg:'#EFF6FF',wFg:'#1D4ED8',n:'Universal',s:'11/75',th:'Fine all-purpose polyester',l:'1.5&ndash;2.5',p:'1&ndash;2',notes:'Use Foot H for cleanest stitch; stabilize loosely woven batiste'},
+  {f:'Silk / Satin',w:'Light',wBg:'#EFF6FF',wFg:'#1D4ED8',n:'Universal',s:'11/75',th:'Polyester or silk thread',l:'2&ndash;2.5',p:'1&ndash;2',notes:'Pin in seam allowance only; tissue paper under fabric prevents skips'},
+  {f:'Quilting cotton / Muslin',w:'Light&ndash;Medium',wBg:'#FFFBEB',wFg:'#B45309',n:'Universal',s:'11&ndash;14/75&ndash;90',th:'All-purpose cotton or polyester',l:'2&ndash;2.5',p:'3',notes:'Standard settings; pre-wash before cutting'},
+  {f:'Gingham / Seersucker / Poplin',w:'Medium',wBg:'#FFFBEB',wFg:'#B45309',n:'Universal',s:'14/90',th:'All-purpose polyester',l:'2&ndash;3',p:'3',notes:'Gingham requires careful pattern matching at seams'},
+  {f:'Linen (light to medium)',w:'Medium',wBg:'#FFFBEB',wFg:'#B45309',n:'Universal',s:'14/90',th:'All-purpose polyester or linen',l:'2.5&ndash;3',p:'3',notes:'Pre-wash; linen frays heavily &mdash; finish all edges before construction'},
+  {f:'Wool suiting / Flannel',w:'Medium',wBg:'#FFFBEB',wFg:'#B45309',n:'Universal',s:'14/90',th:'Polyester',l:'2.5&ndash;3',p:'3',notes:'Walking foot strongly recommended; press seams with steam before continuing'},
+  {f:'Velvet / Velour / Corduroy',w:'Medium',wBg:'#FFFBEB',wFg:'#B45309',n:'Universal',s:'14/90',th:'All-purpose polyester',l:'2&ndash;2.5',p:'1',notes:'Always sew with the pile direction; walking foot prevents layer shift; never press the pile side'},
+  {f:'Denim (light, 6&ndash;8 oz)',w:'Medium&ndash;Heavy',wBg:'#F0FDFA',wFg:'#0F766E',n:'Denim/Jeans',s:'14/90',th:'All-purpose polyester',l:'2.5&ndash;3',p:'3',notes:'Use denim needle for clean penetration; topstitching thread for jeans seams'},
+  {f:'Denim (heavy, 12+ oz) / Canvas',w:'Heavy',wBg:'#F9E8EC',wFg:'#C41E3A',n:'Denim/Jeans',s:'16&ndash;18/100&ndash;110',th:'Heavy-duty polyester',l:'3&ndash;4',p:'3',notes:'Hand-walk needle over thick seam crossings; reduce speed; multiple layers may need larger needle'},
+  {f:'Upholstery / Heavy canvas',w:'Heavy',wBg:'#F9E8EC',wFg:'#C41E3A',n:'Universal heavy',s:'16&ndash;18/100',th:'Heavy-duty upholstery thread',l:'3&ndash;4',p:'3',notes:'Walking foot required for multiple thick layers'},
+  {f:'Jersey / Cotton knit',w:'Stretch',wBg:'#EFF6FF',wFg:'#1D4ED8',n:'Ballpoint (SUK)',s:'11&ndash;14/75&ndash;90',th:'Polyester',l:'S.S.',p:'1&ndash;2',notes:'Use any stretch stitch; ballpoint prevents snags; do not pull fabric while sewing'},
+  {f:'Interlock / Ponte de Roma',w:'Stretch',wBg:'#EFF6FF',wFg:'#1D4ED8',n:'Ballpoint',s:'14/90',th:'Polyester',l:'S.S.',p:'2',notes:'More stable than jersey; straight stretch stitch works well'},
+  {f:'Spandex / Lycra / Swimwear',w:'High stretch',wBg:'#F0FDFA',wFg:'#0F766E',n:'Stretch',s:'11/75',th:'Woolly nylon or polyester',l:'S.S.',p:'1',notes:'Use overcast stretch or serging stitch; woolly nylon in bobbin for comfort'},
+  {f:'Fleece',w:'Stretch',wBg:'#EFF6FF',wFg:'#1D4ED8',n:'Ballpoint',s:'14/90',th:'Polyester',l:'S.S. or 3',p:'2',notes:'Edges do not fray &mdash; no edge finishing needed; walking foot prevents shifting'},
+  {f:'Ripstop nylon / Outdoor fabric',w:'Technical',wBg:'#FFFBEB',wFg:'#B45309',n:'Universal',s:'14/90',th:'Polyester',l:'2.5&ndash;3',p:'3',notes:'Test tension carefully; slippery &mdash; use clips over pins when possible'},
+  {f:'Faux leather / Vinyl',w:'Heavy',wBg:'#F9E8EC',wFg:'#C41E3A',n:'Leather or Universal',s:'14&ndash;16/90&ndash;100',th:'Heavy polyester',l:'3&ndash;4',p:'3',notes:'Use clips not pins (holes are permanent); walking foot or Teflon foot recommended'},
+  {f:'Real leather',w:'Heavy',wBg:'#F9E8EC',wFg:'#C41E3A',n:'Leather',s:'14&ndash;16/90&ndash;100',th:'Heavy waxed polyester',l:'3&ndash;4',p:'3',notes:'Leather needle (wedge point); clips not pins; do not unpick &mdash; holes remain'},
+];
 
-function buildQuickTable() {
-  const all = [
-    ...UTILITY_STITCHES,
-    ...STRETCH_STITCHES,
-    ...DECORATIVE_STITCHES,
-    ...ADDITIONAL_STITCHES,
-    ...BUTTONHOLE_STITCHES
-  ];
-  const tbody = document.getElementById('quickTableBody');
-  tbody.innerHTML = all.map(s => {
-    const cc = CAT_COLORS[s.theme];
-    return `<tr>
-      <td><strong>${s.name}</strong></td>
-      <td><span class="cat-pill" style="background:${cc.bg};color:${cc.fg}">${CAT_LABELS[s.theme]}</span></td>
-      <td class="mono">${s.sel}</td>
-      <td class="mono">${s.w}</td>
-      <td class="mono">${s.l}</td>
-      <td class="mono">${s.t}</td>
-      <td>${s.feet.map(f => `<span class="foot-tag" style="color:${cc.fg};border-color:${cc.fg}33;background:${cc.bg}">${f}</span>`).join(' ')}</td>
-    </tr>`;
-  }).join('');
-}
+const TECH=[
+  {color:'#1D4ED8',bg:'#EFF6FF',title:'Quilter Attachment',desc:'Maintains consistent spacing between stitch rows &mdash; essential for parallel quilt lines.',steps:['Loosen the quilter bar holding screw.','Slide quilter bar into the hole on the foot holder and set to desired row spacing. Tighten.','Sew first row using needle plate guides or a chalk line.','For each subsequent row, run the quilter bar along the previous stitching line.','For diagonal quilting: mark first diagonal with ruler and chalk, use quilter for the rest.']},
+  {color:'#0F766E',bg:'#F0FDFA',title:'Walking Foot (Optional, part no. 214872011)',desc:'Feeds all layers from above and below simultaneously &mdash; prevents layer shift on quilts, knits, plaids, vinyl, and leather.',steps:['Raise needle and presser foot. Remove standard foot.','Remove thumb screw and foot holder.','Attach walking foot to presser bar &mdash; the lever on the foot must sit above the needle clamp screw.','Secure with thumb screw.','Use at low to medium speed only, stitch length 0&ndash;4.','After use, remove walking foot and reattach standard foot holder.']},
+  {color:'#6D28D9',bg:'#F5F3FF',title:'Corded Buttonhole',desc:'Filler cord sewn beneath the satin stitches gives a raised, firm appearance that resists stretching &mdash; used in tailored garments and outerwear.',steps:['Complete all automatic buttonhole setup steps (Foot R, selector D, lever down).','With foot raised, hook filler cord on the spur at the rear of Foot R.','Bring both cord ends under the foot toward the front. Hook into the fork guides on the front of the foot.','Lower needle and foot. Sew the buttonhole normally at slow speed &mdash; stitches sew over the cord.','Cut only the sewing threads, not the cord.','Pull loose cord ends to tighten under bartacks. Thread onto a hand needle and draw to wrong side. Knot and trim.']},
+  {color:'#B45309',bg:'#FFFBEB',title:'Hemmer Foot (Optional, part no. 200013105)',desc:'Rolls a tiny double hem automatically as you sew &mdash; ideal for scarves, table linens, and tricot. Produces a 2mm rolled hem without hand-rolling.',steps:['Make a double 0.3 cm fold about 8 cm long at the starting edge. Press.','Lower needle into fabric at start. Attach hemmer foot.','Sew 3&ndash;4 stitches while holding both threads. Stop with needle down.','Lift foot. Insert folded portion into the scroll/curl of the foot.','Lower foot. Sew, gently guiding the fabric edge into the scroll to keep it feeding.','Trim corners diagonally before hemming to reduce corner bulk.']},
+  {color:'#C41E3A',bg:'#F9E8EC',title:'Gathering (Ruffles)',desc:'Create even gathers for ruffles, yokes, and decorative fullness using two rows of long straight stitch.',steps:['Set selector 6&ndash;8, length 3.5&ndash;4. Loosen tension one step. Do not backstitch.','Sew two parallel rows: first at 0.6 cm (1/4"), second at 1.3 cm (1/2") from raw edge. Leave long thread tails.','Hold both bobbin threads from the same end. Pull both simultaneously, sliding fabric to gather.','Distribute gathers evenly to match the receiving fabric. Pin in place.','Set stitch length to 2&ndash;2.5 and sew the seam between the two gathering rows.','Remove gathering threads after the seam is sewn.']},
+  {color:'#15803D',bg:'#F0FDF4',title:'Free-arm Sewing (Cuffs & Sleeves)',desc:'Remove the extension table to expose the free arm cylinder for sewing tubular pieces in the round.',steps:['Pull the extension table away from the machine to detach it. The accessory box is stored inside.','Slip the tubular piece (sleeve, cuff, trouser leg) over the free arm.','Adjust so the seam line is positioned correctly under the needle.','Sew the seam, turning the fabric on the free arm as you go.','Reattach the extension table by pushing it back until it snaps into place.']},
+  {color:'#0F766E',bg:'#F0FDFA',title:'Twin Needle Sewing',desc:'Two parallel rows of straight stitching on top with a zigzag underside &mdash; ideal for professional knit hems and pintucking.',steps:['Use the additional spool pin for a second spool of thread.','Thread both needles through the single threading path, splitting at the needle.','Set stitch width within the triangle range marked on the width dial.','Use straight stitch only &mdash; never zigzag or wide stitches with twin needle.','Sew slowly. Two parallel lines on top; a zigzag underneath that allows slight stretch.']},
+];
 
-/* ═══════════════════════════════════════════════════════════════
-   BUILD STITCH CARDS
-═══════════════════════════════════════════════════════════════ */
+const TROUBLE=[
+  {s:'&#129525; Needle thread breaks',c:['Thread not threaded correctly through all guides &mdash; rethread completely from the spool','Tension too tight &mdash; lower the number by 1&ndash;2','Needle bent or blunt &mdash; replace it','Needle inserted incorrectly (flat side must face rear; push up as far as possible)','Both threads not drawn 10&ndash;15 cm to the rear before starting','Thread too heavy or fine for the needle size in use']},
+  {s:'&#129625; Bobbin thread breaks',c:['Bobbin not threaded correctly &mdash; remove and rethread following the diagram on the hook cover plate','Lint collected in the bobbin holder &mdash; clean the area','Bobbin damaged and does not turn smoothly &mdash; replace (Sears stock no. 6870)']},
+  {s:'&#128165; Needle breaks',c:['Needle not inserted correctly (flat side to rear, pushed all the way up)','Needle bent &mdash; test on flat surface and replace','Clamp screw loose &mdash; tighten firmly','Thread tension too tight','Fabric pulled while stitching &mdash; let feed dogs move the fabric','Needle too fine for fabric','Stitch width too wide for attached foot (Foot C must be 5&ndash;6.5; Foot H must be 0)']},
+  {s:'&#11015; Skipped stitches',c:['Needle inserted incorrectly','Needle bent or blunt &mdash; replace','Wrong needle type for fabric (knits require ballpoint; spandex requires stretch needle)','Thread not threaded properly','Machine sewing too fast for the fabric &mdash; reduce speed']},
+  {s:'&#12336; Seam puckering',c:['Thread tension too tight &mdash; lower the number','Needle thread not threaded properly (especially the check spring holder section)','Needle too heavy for the fabric &mdash; use a finer needle','Stitch length too long for the fabric weight','Fabric pulled while sewing']},
+  {s:'&#128760; Fabric not feeding',c:['Stitch length too short &mdash; increase length','Feed dogs not raised after darning &mdash; push lever and turn handwheel','Feed dogs packed with lint &mdash; clean shuttle race and feed dogs','Presser foot pressure too light for fabric thickness &mdash; increase pressure lever']},
+  {s:'&#10060; Machine does not run',c:['Not plugged in &mdash; check both ends of the power cord','Foot controller not connected to machine socket','Thread caught in shuttle race &mdash; remove bobbin holder, clear the jam','Handwheel pushed out for bobbin winding and not re-engaged &mdash; push handwheel firmly back in']},
+  {s:'&#128226; Noisy operation',c:['Thread caught in hook race &mdash; remove bobbin holder, clear all thread','Lint in shuttle race &mdash; clean thoroughly','Machine has not been oiled recently &mdash; oil the two points inside face cover','Needle bent and hitting foot or plate &mdash; replace needle']},
+  {s:'&#128260; Stretch stitch patterns distorted',c:['Feed balance dial needs adjustment &mdash; toward &minus; if pattern is stretched out; toward + if compressed']},
+  {s:'&#129529; Thread bunching under fabric at start',c:['Both threads not drawn 10&ndash;15 cm to the rear before starting','Presser foot not lowered before beginning &mdash; must be down to engage tension discs','Thread not seated in tension discs &mdash; rethread with presser foot raised']},
+];
 
-function buildCard(s) {
-  const cc = CAT_COLORS[s.theme];
-  return `<div class="stitch-card theme-${s.theme}">
-    <div class="stitch-card-header">
-      <div class="stitch-name">${s.name}</div>
-      <span class="selector-badge">${s.sel}</span>
+function wikiCard(s){
+  const c=CC[s.theme];
+  const ft=s.feet.length
+    ?s.feet.map(f=>`<span class="foot-tag" style="color:${c.fg};border-color:${c.fg}44;background:${c.bg}">Foot ${f}</span>`).join('')
+    :`<span class="foot-tag" style="color:var(--ink-muted);border-color:var(--cream-dark)">No foot</span>`;
+  const note=s.note?`<div class="info-box warn" style="margin:.75rem 0 0;font-size:.82rem">${s.note}</div>`:'';
+  return `<div class="wiki-card theme-${s.theme}">
+    <div class="wiki-header"><div class="wiki-header-top"><h3 class="wiki-name">${s.name}</h3><span class="wiki-sel">Sel. ${s.sel}</span></div><p class="wiki-tagline">${s.tag}</p></div>
+    <div class="wiki-settings">
+      <div class="wiki-setting"><span class="ws-label">Width</span><span class="ws-val">${s.w}</span></div>
+      <div class="wiki-setting"><span class="ws-label">Length</span><span class="ws-val">${s.l}</span></div>
+      <div class="wiki-setting"><span class="ws-label">Tension</span><span class="ws-val">${s.t}</span></div>
+      <div class="wiki-setting"><span class="ws-label">Foot</span><div style="display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.1rem">${ft}</div></div>
     </div>
-    <div class="stitch-card-body">
-      <div class="stitch-stat">
-        <span class="stat-label">Width</span>
-        <span class="stat-value">${s.w}</span>
+    <div class="wiki-body">
+      <div class="wiki-col">
+        <h4>&#127919; Best for</h4><div class="use-chips">${s.best.map(u=>`<span class="use-chip">${u}</span>`).join('')}</div>
+        <h4>&#129525; Works with</h4><div class="use-chips">${s.fab.map(f=>`<span class="fabric-chip">${f}</span>`).join('')}</div>
+        ${note}
       </div>
-      <div class="stitch-stat">
-        <span class="stat-label">Length</span>
-        <span class="stat-value">${s.l}</span>
-      </div>
-      <div class="stitch-stat">
-        <span class="stat-label">Tension</span>
-        <span class="stat-value">${s.t}</span>
+      <div class="wiki-col">
+        <h4>&#128203; How to do it</h4>
+        <ol class="technique-steps">${s.steps.map((t,i)=>`<li><span class="step-num">${i+1}</span>${t}</li>`).join('')}</ol>
+        <h4 style="margin-top:1rem">&#128161; Tips</h4>
+        <ul class="tips-list">${s.tips.map(t=>`<li><span class="tip-dot"></span>${t}</li>`).join('')}</ul>
       </div>
     </div>
-    <div class="stitch-card-footer">
-      <div class="foot-tags">
-        ${s.feet.length ? s.feet.map(f => `<span class="foot-tag">Foot ${f}</span>`).join('') : '<span class="stitch-note">No foot</span>'}
-      </div>
-      ${s.note ? `<span class="stitch-note">${s.note}</span>` : ''}
-    </div>
-    ${s.desc ? `<div style="padding:.65rem 1rem;font-size:.82rem;color:var(--ink-soft);border-top:1px solid var(--cream-dark);background:white">${s.desc}</div>` : ''}
   </div>`;
 }
 
-function buildCards(stitches, containerId) {
-  document.getElementById(containerId).innerHTML = stitches.map(buildCard).join('');
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   BUILD FEET
-═══════════════════════════════════════════════════════════════ */
-
-function buildFeet() {
-  document.getElementById('feetGrid').innerHTML = FEET.map(f => `
-    <div class="foot-card">
-      <div class="foot-card-header">
-        <div class="foot-letter" style="background:${f.bg};color:${f.color}">${f.letter}</div>
-        <div>
-          <div class="foot-card-name" style="color:${f.color}">${f.name}</div>
-          <div class="foot-card-subtitle">${f.subtitle}</div>
-        </div>
-      </div>
-      ${f.warning ? `<div style="margin:0 1.25rem;padding:.6rem .75rem;border-radius:6px;background:#FFF7ED;border-left:3px solid #F59E0B;font-size:.78rem;color:#78350F;margin-bottom:.75rem">⚠ ${f.warning}</div>` : ''}
-      ${f.note ? `<div style="margin:0 1.25rem;padding:.6rem .75rem;border-radius:6px;background:var(--blue-light);border-left:3px solid var(--blue);font-size:.78rem;color:#1E3A8A;margin-bottom:.75rem">ℹ ${f.note}</div>` : ''}
-      <div class="foot-uses">
-        <div class="foot-uses-label">Used for</div>
-        <div class="foot-use-list">
-          ${f.uses.map(u => `<span class="use-chip">${u}</span>`).join('')}
-        </div>
-      </div>
-    </div>
-  `).join('');
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   BUILD TROUBLESHOOTING
-═══════════════════════════════════════════════════════════════ */
-
-function buildTrouble() {
-  document.getElementById('troubleList').innerHTML = TROUBLE_DATA.map((t, i) => `
-    <div class="trouble-item" id="trouble-${i}">
-      <button class="trouble-trigger" onclick="toggleTrouble(${i})">
-        <span style="font-size:1.1rem">${t.symptom.split(' ')[0]}</span>
-        <span>${t.symptom.split(' ').slice(1).join(' ')}</span>
-        <span class="chevron">▼</span>
-      </button>
-      <div class="trouble-causes">
-        <ul>
-          ${t.causes.map(c => `<li><span class="cause-dot"></span>${c}</li>`).join('')}
-        </ul>
-      </div>
-    </div>
-  `).join('');
-}
-
-function toggleTrouble(i) {
-  document.getElementById(`trouble-${i}`).classList.toggle('open');
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   NAVIGATION
-═══════════════════════════════════════════════════════════════ */
-
-function navigate(sectionId) {
-  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
-  document.getElementById(sectionId).classList.add('active');
-  document.querySelector(`[data-section="${sectionId}"]`).classList.add('active');
-
-  // Close sidebar on mobile
-  if (window.innerWidth <= 768) {
-    document.getElementById('sidebar').classList.remove('open');
-  }
-
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-document.querySelectorAll('.nav-link').forEach(link => {
-  link.addEventListener('click', () => navigate(link.dataset.section));
-});
-
-document.getElementById('menuToggle').addEventListener('click', () => {
-  document.getElementById('sidebar').classList.toggle('open');
-});
-
-/* ═══════════════════════════════════════════════════════════════
-   SEARCH
-═══════════════════════════════════════════════════════════════ */
-
-document.getElementById('searchInput').addEventListener('input', function () {
-  const q = this.value.toLowerCase().trim();
-  if (!q) {
-    document.getElementById('quickTableBody').querySelectorAll('tr').forEach(r => r.style.display = '');
-    return;
-  }
-  // Navigate to quick ref if not already there
-  navigate('quickref');
-  document.getElementById('quickTableBody').querySelectorAll('tr').forEach(r => {
-    r.style.display = r.textContent.toLowerCase().includes(q) ? '' : 'none';
+function buildLists(){
+  ['utility','stretch','decorative','additional','buttonhole'].forEach(cat=>{
+    document.getElementById(cat+'List').innerHTML=STITCHES[cat].map(wikiCard).join('');
   });
+}
+
+function buildQuickTable(){
+  const ALL=[
+    ...STITCHES.utility.map(s=>({...s,cat:'Utility'})),
+    ...STITCHES.stretch.map(s=>({...s,cat:'Stretch'})),
+    ...STITCHES.decorative.map(s=>({...s,cat:'Decorative'})),
+    ...STITCHES.additional.map(s=>({...s,cat:'Additional'})),
+    ...STITCHES.buttonhole.map(s=>({...s,cat:'Buttonhole'})),
+  ];
+  document.getElementById('quickTbody').innerHTML=ALL.map(s=>{
+    const c=CC[s.theme];
+    const ft=s.feet.map(f=>`<span class="foot-tag" style="color:${c.fg};border-color:${c.fg}44;background:${c.bg}">${f}</span>`).join(' ');
+    const bf=s.best.slice(0,3).join(', ')+(s.best.length>3?'&hellip;':'');
+    return `<tr><td><strong>${s.name}</strong></td><td><span class="cat-pill" style="background:${c.bg};color:${c.fg}">${CN[s.theme]}</span></td><td class="mono">${s.sel}</td><td class="mono">${s.w}</td><td class="mono">${s.l}</td><td class="mono">${s.t}</td><td>${ft}</td><td style="font-size:.82rem;color:var(--ink-soft)">${bf}</td></tr>`;
+  }).join('');
+}
+
+function buildFeet(){
+  document.getElementById('feetGrid').innerHTML=FEET.map(f=>`<div class="foot-card">
+    <div class="foot-card-header"><div class="foot-letter" style="background:${f.bg};color:${f.color}">${f.L}</div><div><div class="foot-card-name" style="color:${f.color}">${f.name}</div><div class="foot-card-sub">${f.sub}</div></div></div>
+    <div class="foot-body">
+      <div><div class="foot-section-label">What it does</div><p class="foot-desc">${f.desc}</p></div>
+      ${f.warn?`<div class="info-box warn" style="margin:0;font-size:.82rem">&#9888; ${f.warn}</div>`:''}
+      <div><div class="foot-section-label">Used for</div><div class="use-chips">${f.uses.map(u=>`<span class="use-chip">${u}</span>`).join('')}</div></div>
+    </div>
+  </div>`).join('');
+}
+
+function buildFabricTable(){
+  document.getElementById('fabricTbody').innerHTML=FABRIC.map(r=>`<tr>
+    <td>${r.f}</td>
+    <td><span class="weight-badge" style="background:${r.wBg};color:${r.wFg}">${r.w}</span></td>
+    <td>${r.n}</td><td class="mono">${r.s}</td><td>${r.th}</td>
+    <td class="mono">${r.l}</td><td class="mono" style="text-align:center">${r.p}</td>
+    <td style="font-size:.82rem;color:var(--ink-soft)">${r.notes}</td>
+  </tr>`).join('');
+}
+
+function buildTech(){
+  document.getElementById('techGrid').innerHTML=TECH.map(t=>`<div class="tech-card">
+    <div class="tech-header" style="background:${t.bg}"><h3 style="color:${t.color}">${t.title}</h3><p>${t.desc}</p></div>
+    <div class="tech-body"><div class="tech-steps">${t.steps.map((s,i)=>`<div class="tech-step"><span class="step-num" style="background:${t.color};color:white">${i+1}</span><span style="font-size:.875rem;color:var(--ink-soft)">${s}</span></div>`).join('')}</div></div>
+  </div>`).join('');
+}
+
+function buildTrouble(){
+  document.getElementById('troubleList').innerHTML=TROUBLE.map((t,i)=>`<div class="trouble-item" id="tr${i}">
+    <button class="trouble-trigger" onclick="toggleT(${i})"><span>${t.s}</span><span class="chevron">&#9660;</span></button>
+    <div class="trouble-body"><ul class="trouble-causes">${t.c.map(c=>`<li><span class="c-dot"></span>${c}</li>`).join('')}</ul></div>
+  </div>`).join('');
+}
+
+function toggleT(i){document.getElementById('tr'+i).classList.toggle('open');}
+
+function navigate(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelector('[data-section="'+id+'"]').classList.add('active');
+  if(window.innerWidth<=768)document.getElementById('sidebar').classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+document.querySelectorAll('.nav-link').forEach(l=>l.addEventListener('click',()=>navigate(l.dataset.section)));
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));
+document.getElementById('searchInput').addEventListener('input',function(){
+  const q=this.value.toLowerCase().trim();
+  const rows=document.querySelectorAll('#quickTbody tr');
+  if(!q){rows.forEach(r=>r.style.display='');return;}
+  navigate('quickref');
+  rows.forEach(r=>{r.style.display=r.textContent.toLowerCase().includes(q)?'':'none';});
 });
 
-/* ═══════════════════════════════════════════════════════════════
-   INIT
-═══════════════════════════════════════════════════════════════ */
-
-buildQuickTable();
-buildFeet();
-buildCards(UTILITY_STITCHES,    'utilityCards');
-buildCards(STRETCH_STITCHES,    'stretchCards');
-buildCards(DECORATIVE_STITCHES, 'decorativeCards');
-buildCards(ADDITIONAL_STITCHES, 'additionalCards');
-buildCards(BUTTONHOLE_STITCHES, 'buttonholeCards');
-buildTrouble();
+buildQuickTable();buildFeet();buildLists();buildFabricTable();buildTech();buildTrouble();
 </script>
 </body>
 </html>
